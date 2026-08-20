@@ -1,0 +1,5338 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body class="min-h-screen bg-gray-300">
+
+    <!-- Top Section -->
+    <section class="bg-gray-900 text-white shadow-md">
+        <div class="container mx-auto px-4 py-2.5 
+                flex flex-col md:flex-row 
+                items-center justify-between gap-3">
+
+            <!-- Contact / Offer -->
+            <div class="flex items-center gap-2 text-sm md:text-base">
+                <span class="text-gray-300">
+                    Exclusive Discounts Going On
+                </span>
+
+                <span class="hidden md:block text-gray-500">|</span>
+
+                <a href="tel:016615178" class="flex items-center gap-2 
+                  text-green-400 hover:text-green-300 
+                  transition duration-300 font-semibold">
+
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+
+                    <span>Contact on WhatsApp</span>
+
+                    <span class="text-white font-bold">
+                        01-6615178
+                    </span>
+                </a>
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="flex items-center gap-2">
+
+                <span class="text-gray-400 text-sm mr-2 hidden sm:block">
+                    Follow Us:
+                </span>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/Kulau2073" target="_blank" class="w-8 h-8 flex items-center justify-center
+                  rounded-full bg-blue-600
+                  hover:bg-blue-500 hover:scale-110
+                  transition duration-300">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <!-- YouTube -->
+                <a href="#" class="w-8 h-8 flex items-center justify-center
+                  rounded-full bg-red-600
+                  hover:bg-red-500 hover:scale-110
+                  transition duration-300">
+
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="w-8 h-8 flex items-center justify-center
+                  rounded-full bg-pink-600
+                  hover:bg-pink-500 hover:scale-110
+                  transition duration-300">
+
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+    <!----------------Top Section End------------->
+
+    <!-- Header -->
+    <header class="w-full bg-white shadow-md sticky top-0 z-50">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="min-h-[75px] flex items-center justify-between gap-3">
+
+                <!-- ================= LOGO ================= -->
+                <a href="#" class="flex items-center gap-2 sm:gap-3 min-w-0">
+
+                    <img src="img/logo.png" class="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 object-contain shrink-0"
+                        alt="Kulau Secondary School Logo">
+
+                    <div class="leading-tight min-w-0">
+
+                        <h1 class="
+            text-sm
+            sm:text-base
+            md:text-lg
+            lg:text-xl
+            font-bold
+            italic
+            text-gray-900
+            tracking-wide
+            truncate
+          ">
+                            KULAU SECONDARY SCHOOL
+                        </h1>
+
+                        <p class="
+            text-[8px]
+            sm:text-[10px]
+            md:text-xs
+            font-light
+            italic
+            text-gray-500
+            tracking-wide
+          ">
+                            Knowledge • Discipline • Success
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- ================= DESKTOP NAVIGATION ================= -->
+                <nav class="hidden lg:flex items-center">
+
+                    <ul class="flex items-center gap-5 xl:gap-7">
+
+                        <li>
+                            <a href="index.htm" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="aboutus.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admission.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Admission
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="program.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Programs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="career.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Career
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Gallery
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+
+                <!-- ================= RIGHT SIDE ================= -->
+                <div class="flex items-center gap-2 shrink-0">
+
+                    <!-- Login Desktop -->
+                    <a href="login.html" class="
+            hidden sm:flex
+            items-center
+            gap-2
+            px-4
+            py-2
+            rounded-lg
+            bg-blue-600
+            text-white
+            text-sm
+            font-semibold
+            shadow-sm
+            hover:bg-blue-700
+            hover:shadow-md
+            transition
+            duration-300
+          ">
+                        Login
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                    </a>
+
+
+                    <!-- Mobile Menu Button -->
+                    <button id="menuBtn" type="button" class="
+            lg:hidden
+            w-10
+            h-10
+            flex
+            items-center
+            justify-center
+            rounded-lg
+            bg-gray-100
+            text-gray-700
+            hover:bg-blue-100
+            hover:text-blue-600
+            transition
+            duration-300
+          " aria-label="Open Menu">
+                        <i id="menuIcon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= MOBILE MENU ================= -->
+            <div id="mobileMenu" class="hidden lg:hidden border-t border-gray-100">
+
+                <nav class="py-3">
+
+                    <ul class="flex flex-col gap-1">
+
+                        <li>
+                            <a href="index.htm" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-house w-5"></i>
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="aboutus.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-school w-5"></i>
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admission.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-user-plus w-5"></i>
+                                Admission
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="program.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-book w-5"></i>
+                                Programs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="carrer.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-briefcase w-5"></i>
+                                Career
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-images w-5"></i>
+                                Gallery
+                            </a>
+                        </li>
+
+
+                        <!-- Mobile Login -->
+                        <li class="pt-2">
+
+                            <a href="login.html" class="
+                flex
+                items-center
+                justify-center
+                gap-2
+                w-full
+                px-4
+                py-3
+                rounded-lg
+                bg-blue-600
+                text-white
+                font-semibold
+                hover:bg-blue-700
+                transition
+              ">
+                                Login
+                                <i class="fa-solid fa-right-to-bracket"></i>
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuIcon = document.getElementById("menuIcon");
+
+        menuBtn.addEventListener("click", () => {
+
+            mobileMenu.classList.toggle("hidden");
+
+            if (mobileMenu.classList.contains("hidden")) {
+
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+
+            } else {
+
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-xmark");
+
+            }
+
+        });
+
+    </script>
+    <!-----------------Header End----------->
+
+
+    <!-----------Banner------------>
+    <!-- Hero Banner -->
+    <section class="w-full bg-gray-100">
+
+        <div class="max-w-7xl mx-auto px-2 sm:px-4 lg:px-6">
+
+            <div class="
+      relative
+      overflow-hidden
+      rounded-none
+      sm:rounded-xl
+      shadow-lg
+      group
+    ">
+
+                <!-- Banner Image -->
+                <img src="img/Banner.png" alt="Kulau Secondary School" class="
+          w-full
+          h-[260px]
+          sm:h-[350px]
+          md:h-[450px]
+          lg:h-[550px]
+          xl:h-[620px]
+          object-cover
+          object-center
+          transition
+          duration-700
+          group-hover:scale-105
+        ">
+
+
+                <!-- Dark Gradient Overlay -->
+                <div class="
+        absolute
+        inset-0
+        bg-gradient-to-r
+        from-black/70
+        via-black/30
+        to-transparent
+      "></div>
+
+
+                <!-- Hero Content -->
+                <div class="
+        absolute
+        inset-0
+        flex
+        items-center
+      ">
+
+                    <div class="
+          px-5
+          sm:px-8
+          md:px-12
+          lg:px-16
+          max-w-2xl
+          text-white
+        ">
+
+                        <!-- Small Label -->
+                        <span class="
+            inline-block
+            mb-3
+            px-3
+            py-1
+            rounded-full
+            bg-blue-600/90
+            text-[10px]
+            sm:text-xs
+            md:text-sm
+            font-semibold
+            tracking-wider
+            uppercase
+          ">
+                            Welcome to Kulau
+                        </span>
+
+
+                        <!-- Title -->
+                        <h1 class="
+            text-2xl
+            sm:text-3xl
+            md:text-4xl
+            lg:text-5xl
+            xl:text-6xl
+            font-bold
+            leading-tight
+            drop-shadow-lg
+          ">
+                            Kulau Secondary School
+                        </h1>
+
+
+                        <!-- Subtitle -->
+                        <p class="
+            mt-3
+            sm:mt-4
+            text-xs
+            sm:text-sm
+            md:text-base
+            lg:text-lg
+            text-gray-200
+            leading-relaxed
+            max-w-xl
+          ">
+                            Knowledge • Discipline • Success
+                        </p>
+
+
+                        <!-- Description -->
+                        <p class="
+            hidden
+            sm:block
+            mt-2
+            md:mt-3
+            text-xs
+            md:text-sm
+            lg:text-base
+            text-gray-300
+            max-w-lg
+          ">
+                            Empowering students through quality education,
+                            discipline and holistic development.
+                        </p>
+
+
+                        <!-- Buttons -->
+                        <div class="
+            flex
+            flex-wrap
+            gap-2
+            sm:gap-3
+            mt-5
+            sm:mt-6
+          ">
+
+                            <a href="#admission" class="
+                inline-flex
+                items-center
+                gap-2
+                px-4
+                sm:px-5
+                py-2
+                sm:py-2.5
+                rounded-lg
+                bg-blue-600
+                hover:bg-blue-700
+                text-white
+                text-xs
+                sm:text-sm
+                font-semibold
+                shadow-lg
+                hover:shadow-xl
+                transition
+                duration-300
+              ">
+                                Apply for Admission
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+
+                            <a href="#about" class="
+                inline-flex
+                items-center
+                gap-2
+                px-4
+                sm:px-5
+                py-2
+                sm:py-2.5
+                rounded-lg
+                bg-white/10
+                backdrop-blur-sm
+                border
+                border-white/40
+                hover:bg-white
+                hover:text-gray-900
+                text-white
+                text-xs
+                sm:text-sm
+                font-semibold
+                transition
+                duration-300
+              ">
+                                Learn More
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Bottom Scroll Indicator -->
+                <div class="
+        absolute
+        bottom-4
+        left-1/2
+        -translate-x-1/2
+        hidden
+        md:flex
+        flex-col
+        items-center
+        text-white
+        opacity-80
+      ">
+
+                    <span class="text-[10px] tracking-widest uppercase">
+                        Scroll
+                    </span>
+
+                    <i class="fa-solid fa-chevron-down animate-bounce mt-1"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-----------Banner------------>
+
+
+    <!------------Introduction Start---------->
+    <section class="w-full bg-gray-50 py-12 sm:py-16 lg:py-20">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-10 sm:mb-14">
+
+                <span class="
+        inline-block
+        px-4 py-1
+        rounded-full
+        bg-rose-100
+        text-rose-700
+        text-xs sm:text-sm
+        font-semibold
+        tracking-wide
+      ">
+                    हाम्रो विद्यालय
+                </span>
+
+                <h2 class="
+        mt-3
+        text-3xl
+        sm:text-4xl
+        lg:text-5xl
+        font-bold
+        text-rose-800
+        italic
+      ">
+                    परिचय
+                </h2>
+
+                <div class="flex justify-center items-center gap-2 mt-4">
+
+                    <span class="w-12 h-[2px] bg-rose-300"></span>
+
+                    <i class="fa-solid fa-graduation-cap text-rose-700"></i>
+
+                    <span class="w-12 h-[2px] bg-rose-300"></span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Content -->
+            <div class="
+      grid
+      grid-cols-1
+      lg:grid-cols-3
+      gap-8
+      lg:gap-10
+      items-stretch
+    ">
+
+
+                <!-- Introduction -->
+                <div class="
+        lg:col-span-2
+        bg-white
+        rounded-2xl
+        p-6
+        sm:p-8
+        lg:p-10
+        shadow-sm
+        border
+        border-gray-100
+        hover:shadow-lg
+        transition
+        duration-300
+      ">
+
+                    <div class="flex items-center gap-3 mb-6">
+
+                        <div class="
+            w-11 h-11
+            flex items-center justify-center
+            rounded-xl
+            bg-rose-100
+            text-rose-700
+          ">
+                            <i class="fa-solid fa-school text-lg"></i>
+                        </div>
+
+                        <h3 class="
+            text-xl
+            sm:text-2xl
+            font-bold
+            text-gray-800
+          ">
+                            विद्यालयको परिचय
+                        </h3>
+
+                    </div>
+
+
+                    <div class="
+          text-gray-600
+          text-base
+          sm:text-lg
+          leading-8
+          text-justify
+        ">
+
+                        <p class="mb-5">
+                            यो एक शैक्षिक संस्था हो, जसको मुख्य उद्देश्य विद्यार्थीहरूलाई
+                            गुणस्तरीय शिक्षा प्रदान गर्नु हो। यस संस्थाले शैक्षिक उत्कृष्टता,
+                            व्यक्तिगत विकास तथा व्यावहारिक सीपको विकासलाई प्रोत्साहन गर्ने
+                            सहयोगी र प्रेरणादायी सिकाइ वातावरण निर्माण गर्न प्रतिबद्ध छ।
+                        </p>
+
+                        <p class="mb-5">
+                            संस्थाले विद्यार्थीहरूको विविध आवश्यकता पूरा गर्न तथा उनीहरूलाई
+                            भविष्यका चुनौतीहरूको सामना गर्न सक्षम बनाउने उद्देश्यले व्यवस्थित
+                            शैक्षिक कार्यक्रमहरू सञ्चालन गर्दै आएको छ। योग्य तथा अनुभवी
+                            शिक्षकहरू, आधुनिक शिक्षण विधि र सर्वाङ्गीण विकासमा विशेष जोड दिँदै
+                            संस्थाले जिम्मेवार, आत्मविश्वासी र ज्ञानवान् व्यक्तित्व निर्माण गर्ने
+                            लक्ष्य राखेको छ।
+                        </p>
+
+                        <p>
+                            यस संस्थाको मुख्य उद्देश्य शिक्षामार्फत विद्यार्थीहरूलाई सशक्त
+                            बनाउनुका साथै समाज तथा राष्ट्रको विकासमा सकारात्मक योगदान पुर्‍याउने
+                            सक्षम नागरिक तयार गर्नु हो।
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Mission Card -->
+                <div class="
+        relative
+        overflow-hidden
+        bg-gradient-to-br
+        from-rose-800
+        to-rose-950
+        rounded-2xl
+        p-7
+        sm:p-8
+        text-white
+        shadow-lg
+      ">
+
+                    <!-- Decorative Circle -->
+                    <div class="
+          absolute
+          -top-12
+          -right-12
+          w-32
+          h-32
+          rounded-full
+          bg-white/10
+        "></div>
+
+                    <div class="
+          absolute
+          -bottom-16
+          -left-16
+          w-40
+          h-40
+          rounded-full
+          bg-white/5
+        "></div>
+
+
+                    <div class="relative z-10">
+
+                        <div class="
+            w-14 h-14
+            flex items-center justify-center
+            rounded-2xl
+            bg-white/10
+            border border-white/20
+            mb-6
+          ">
+                            <i class="fa-solid fa-bullseye text-2xl"></i>
+                        </div>
+
+
+                        <h3 class="
+            text-2xl
+            font-bold
+            mb-4
+          ">
+                            हाम्रो उद्देश्य
+                        </h3>
+
+
+                        <p class="
+            text-rose-100
+            leading-7
+            text-sm
+            sm:text-base
+          ">
+                            गुणस्तरीय शिक्षा, अनुशासन र नैतिक मूल्यका माध्यमबाट
+                            विद्यार्थीहरूको सर्वाङ्गीण विकास गर्दै जिम्मेवार,
+                            आत्मविश्वासी र सक्षम नागरिक निर्माण गर्नु।
+                        </p>
+
+
+                        <!-- Features -->
+                        <div class="mt-8 space-y-4">
+
+                            <div class="flex items-center gap-3">
+
+                                <div class="
+                w-9 h-9
+                rounded-full
+                bg-white/10
+                flex items-center justify-center
+              ">
+                                    <i class="fa-solid fa-check text-sm"></i>
+                                </div>
+
+                                <span class="text-sm">
+                                    गुणस्तरीय शिक्षा
+                                </span>
+
+                            </div>
+
+
+                            <div class="flex items-center gap-3">
+
+                                <div class="
+                w-9 h-9
+                rounded-full
+                bg-white/10
+                flex items-center justify-center
+              ">
+                                    <i class="fa-solid fa-check text-sm"></i>
+                                </div>
+
+                                <span class="text-sm">
+                                    अनुशासन र चरित्र निर्माण
+                                </span>
+
+                            </div>
+
+
+                            <div class="flex items-center gap-3">
+
+                                <div class="
+                w-9 h-9
+                rounded-full
+                bg-white/10
+                flex items-center justify-center
+              ">
+                                    <i class="fa-solid fa-check text-sm"></i>
+                                </div>
+
+                                <span class="text-sm">
+                                    विद्यार्थीको सर्वाङ्गीण विकास
+                                </span>
+
+                            </div>
+
+
+                            <div class="flex items-center gap-3">
+
+                                <div class="
+                w-9 h-9
+                rounded-full
+                bg-white/10
+                flex items-center justify-center
+              ">
+                                    <i class="fa-solid fa-check text-sm"></i>
+                                </div>
+
+                                <span class="text-sm">
+                                    जिम्मेवार नागरिक निर्माण
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!------------Introduction End ---------->
+
+    <!----------------Note Start------------>
+    <section class="w-full bg-gray-50 py-10 sm:py-14">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="
+      grid
+      grid-cols-1
+      sm:grid-cols-2
+      lg:grid-cols-3
+      gap-5
+      lg:gap-7
+    ">
+
+                <!-- Students -->
+                <div class="
+        group
+        relative
+        overflow-hidden
+        bg-white
+        rounded-2xl
+        p-6
+        sm:p-7
+        border
+        border-gray-100
+        shadow-sm
+        hover:shadow-xl
+        hover:-translate-y-1
+        transition-all
+        duration-300
+      ">
+
+                    <div class="
+          absolute
+          -right-8
+          -top-8
+          w-24
+          h-24
+          rounded-full
+          bg-blue-50
+          group-hover:scale-150
+          transition-transform
+          duration-500
+        "></div>
+
+                    <div class="relative z-10 flex items-center gap-5">
+
+                        <div class="
+            w-14
+            h-14
+            sm:w-16
+            sm:h-16
+            shrink-0
+            flex
+            items-center
+            justify-center
+            rounded-2xl
+            bg-blue-100
+            text-blue-600
+            group-hover:bg-blue-600
+            group-hover:text-white
+            transition
+            duration-300
+          ">
+                            <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                        </div>
+
+                        <div>
+                            <p class="
+              text-2xl
+              sm:text-3xl
+              font-bold
+              text-gray-800
+            ">
+                                १,०००+
+                            </p>
+
+                            <p class="
+              mt-1
+              text-sm
+              sm:text-base
+              text-gray-500
+              font-medium
+            ">
+                                विद्यार्थीहरू
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Excellence -->
+                <div class="
+        group
+        relative
+        overflow-hidden
+        bg-white
+        rounded-2xl
+        p-6
+        sm:p-7
+        border
+        border-gray-100
+        shadow-sm
+        hover:shadow-xl
+        hover:-translate-y-1
+        transition-all
+        duration-300
+      ">
+
+                    <div class="
+          absolute
+          -right-8
+          -top-8
+          w-24
+          h-24
+          rounded-full
+          bg-rose-50
+          group-hover:scale-150
+          transition-transform
+          duration-500
+        "></div>
+
+                    <div class="relative z-10 flex items-center gap-5">
+
+                        <div class="
+            w-14
+            h-14
+            sm:w-16
+            sm:h-16
+            shrink-0
+            flex
+            items-center
+            justify-center
+            rounded-2xl
+            bg-rose-100
+            text-rose-600
+            group-hover:bg-rose-600
+            group-hover:text-white
+            transition
+            duration-300
+          ">
+                            <i class="fa-solid fa-handshake text-2xl"></i>
+                        </div>
+
+                        <div>
+                            <p class="
+              text-2xl
+              sm:text-3xl
+              font-bold
+              text-gray-800
+            ">
+                                १००%
+                            </p>
+
+                            <p class="
+              mt-1
+              text-sm
+              sm:text-base
+              text-gray-500
+              font-medium
+            ">
+                                उत्कृष्टता
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Service -->
+                <div class="
+        group
+        relative
+        overflow-hidden
+        bg-white
+        rounded-2xl
+        p-6
+        sm:p-7
+        border
+        border-gray-100
+        shadow-sm
+        hover:shadow-xl
+        hover:-translate-y-1
+        transition-all
+        duration-300
+        sm:col-span-2
+        lg:col-span-1
+      ">
+
+                    <div class="
+          absolute
+          -right-8
+          -top-8
+          w-24
+          h-24
+          rounded-full
+          bg-emerald-50
+          group-hover:scale-150
+          transition-transform
+          duration-500
+        "></div>
+
+                    <div class="relative z-10 flex items-center gap-5">
+
+                        <div class="
+            w-14
+            h-14
+            sm:w-16
+            sm:h-16
+            shrink-0
+            flex
+            items-center
+            justify-center
+            rounded-2xl
+            bg-emerald-100
+            text-emerald-600
+            group-hover:bg-emerald-600
+            group-hover:text-white
+            transition
+            duration-300
+          ">
+                            <i class="fa-regular fa-clock text-2xl"></i>
+                        </div>
+
+                        <div>
+                            <p class="
+              text-2xl
+              sm:text-3xl
+              font-bold
+              text-gray-800
+            ">
+                                १००%
+                            </p>
+
+                            <p class="
+              mt-1
+              text-sm
+              sm:text-base
+              text-gray-500
+              font-medium
+            ">
+                                समर्पित सेवा
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!----------------Note End------------>
+
+    <!--------------Gallery Start--------------->
+    <section class="w-full bg-white py-14 sm:py-16 lg:py-20">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10">
+
+                <div>
+
+                    <span class="
+          inline-flex
+          items-center
+          gap-2
+          px-4 py-1.5
+          rounded-full
+          bg-blue-50
+          text-blue-600
+          text-xs
+          sm:text-sm
+          font-semibold
+          uppercase
+          tracking-wider
+        ">
+                        <i class="fa-solid fa-camera"></i>
+                        School Memories
+                    </span>
+
+                    <h2 class="
+          mt-4
+          text-3xl
+          sm:text-4xl
+          lg:text-5xl
+          font-bold
+          text-gray-900
+        ">
+                        Our Gallery
+                    </h2>
+
+                    <p class="
+          mt-3
+          max-w-2xl
+          text-sm
+          sm:text-base
+          text-gray-500
+          leading-relaxed
+        ">
+                        Explore memorable moments, school activities, events,
+                        achievements, and student life at Kulau Secondary School.
+                    </p>
+
+                </div>
+
+
+                <!-- View All Button -->
+                <a href="#gallery" class="
+          inline-flex
+          items-center
+          justify-center
+          gap-2
+          px-5
+          py-2.5
+          rounded-xl
+          border
+          border-gray-200
+          bg-white
+          text-gray-700
+          text-sm
+          font-semibold
+          shadow-sm
+          hover:border-blue-500
+          hover:text-blue-600
+          hover:shadow-md
+          transition
+          duration-300
+          shrink-0
+        ">
+                    View All Photos
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Gallery Grid -->
+            <div class="
+      grid
+      grid-cols-1
+      lg:grid-cols-12
+      gap-4
+      sm:gap-5
+    ">
+
+
+                <!-- Featured Image -->
+                <div class="
+        lg:col-span-7
+        group
+        relative
+        overflow-hidden
+        rounded-2xl
+        sm:rounded-3xl
+        h-[300px]
+        sm:h-[400px]
+        lg:h-[560px]
+        shadow-lg
+      ">
+
+                    <img src="img/img1.png" alt="School Campus" class="
+            w-full
+            h-full
+            object-cover
+            transition-transform
+            duration-700
+            group-hover:scale-105
+          ">
+
+                    <!-- Overlay -->
+                    <div class="
+          absolute
+          inset-0
+          bg-gradient-to-t
+          from-black/75
+          via-black/10
+          to-transparent
+        "></div>
+
+
+                    <!-- Content -->
+                    <div class="
+          absolute
+          bottom-0
+          left-0
+          right-0
+          p-5
+          sm:p-7
+          text-white
+        ">
+
+                        <span class="
+            inline-block
+            px-3
+            py-1
+            rounded-full
+            bg-white/20
+            backdrop-blur-md
+            text-xs
+            font-medium
+            mb-3
+          ">
+                            Featured
+                        </span>
+
+                        <h3 class="
+            text-xl
+            sm:text-2xl
+            lg:text-3xl
+            font-bold
+          ">
+                            School Life & Activities
+                        </h3>
+
+                        <p class="
+            mt-1
+            text-sm
+            text-gray-200
+          ">
+                            Creating memories beyond the classroom.
+                        </p>
+
+                    </div>
+
+
+                    <!-- View Icon -->
+                    <button class="
+            absolute
+            top-5
+            right-5
+            w-11
+            h-11
+            rounded-full
+            bg-white/20
+            backdrop-blur-md
+            text-white
+            flex
+            items-center
+            justify-center
+            hover:bg-white
+            hover:text-blue-600
+            transition
+            duration-300
+          " aria-label="View image">
+                        <i class="fa-solid fa-expand"></i>
+                    </button>
+
+                </div>
+
+
+                <!-- Right Side Gallery -->
+                <div class="
+        lg:col-span-5
+        grid
+        grid-cols-2
+        gap-4
+        sm:gap-5
+      ">
+
+
+                    <!-- Image 1 -->
+                    <div class="
+          group
+          relative
+          overflow-hidden
+          rounded-2xl
+          sm:rounded-3xl
+          h-[180px]
+          sm:h-[230px]
+          lg:h-[270px]
+          shadow-md
+        ">
+
+                        <img src="img/img2.jpg" alt="Students Activity" class="
+              w-full
+              h-full
+              object-cover
+              transition-transform
+              duration-700
+              group-hover:scale-110
+            ">
+
+                        <div class="
+            absolute
+            inset-0
+            bg-black/0
+            group-hover:bg-black/30
+            transition
+            duration-300
+          "></div>
+
+                        <div class="
+            absolute
+            bottom-4
+            left-4
+            right-4
+            text-white
+            opacity-0
+            group-hover:opacity-100
+            transition
+            duration-300
+          ">
+                            <p class="text-sm font-semibold">
+                                Student Activities
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Image 2 -->
+                    <div class="
+          group
+          relative
+          overflow-hidden
+          rounded-2xl
+          sm:rounded-3xl
+          h-[180px]
+          sm:h-[230px]
+          lg:h-[270px]
+          shadow-md
+        ">
+
+                        <img src="img/img1.png" alt="School Event" class="
+              w-full
+              h-full
+              object-cover
+              transition-transform
+              duration-700
+              group-hover:scale-110
+            ">
+
+                        <div class="
+            absolute
+            inset-0
+            bg-black/0
+            group-hover:bg-black/30
+            transition
+            duration-300
+          "></div>
+
+                        <div class="
+            absolute
+            bottom-4
+            left-4
+            right-4
+            text-white
+            opacity-0
+            group-hover:opacity-100
+            transition
+            duration-300
+          ">
+                            <p class="text-sm font-semibold">
+                                School Events
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Bottom Wide Image -->
+                    <div class="
+          group
+          relative
+          overflow-hidden
+          rounded-2xl
+          sm:rounded-3xl
+          h-[180px]
+          sm:h-[230px]
+          lg:h-[270px]
+          col-span-2
+          shadow-md
+        ">
+
+                        <img src="img/img2.jpg" alt="School Program" class="
+              w-full
+              h-full
+              object-cover
+              transition-transform
+              duration-700
+              group-hover:scale-110
+            ">
+
+                        <div class="
+            absolute
+            inset-0
+            bg-gradient-to-t
+            from-black/60
+            via-transparent
+            to-transparent
+          "></div>
+
+                        <div class="
+            absolute
+            bottom-5
+            left-5
+            text-white
+          ">
+
+                            <span class="
+              text-xs
+              uppercase
+              tracking-wider
+              text-gray-200
+            ">
+                                Memories
+                            </span>
+
+                            <h3 class="
+              mt-1
+              text-lg
+              sm:text-xl
+              font-bold
+            ">
+                                School Programs & Events
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--------------Gallery end--------------->
+
+    <!-------------Principle Sir Start------------>
+    <section class="w-full bg-gray-50 py-12 sm:py-16">
+
+        <div class="
+    max-w-7xl
+    mx-auto
+    px-4
+    sm:px-6
+    lg:px-8
+  ">
+
+            <div class="
+      relative
+      overflow-hidden
+      bg-gradient-to-br
+      from-blue-600
+      to-blue-800
+      rounded-2xl
+      sm:rounded-3xl
+      shadow-xl
+    ">
+
+                <!-- Decorative Circle -->
+                <div class="
+        absolute
+        -top-20
+        -right-20
+        w-60
+        h-60
+        rounded-full
+        bg-white/10
+      "></div>
+
+                <div class="
+        absolute
+        -bottom-24
+        -left-20
+        w-72
+        h-72
+        rounded-full
+        bg-white/5
+      "></div>
+
+
+                <!-- Content -->
+                <div class="
+        relative
+        z-10
+        grid
+        grid-cols-1
+        lg:grid-cols-12
+        gap-8
+        lg:gap-12
+        items-center
+        p-6
+        sm:p-8
+        lg:p-12
+      ">
+
+
+                    <!-- Principal Profile -->
+                    <div class="
+          lg:col-span-4
+          flex
+          flex-col
+          items-center
+          text-center
+        ">
+
+                        <!-- Image -->
+                        <div class="
+            relative
+            w-40
+            h-40
+            sm:w-48
+            sm:h-48
+            lg:w-56
+            lg:h-56
+          ">
+
+                            <div class="
+              absolute
+              inset-0
+              rounded-full
+              border-4
+              border-white/30
+              scale-105
+            "></div>
+
+                            <img src="img/principle.jpg" alt="Principal Dhanbir Ram Sharki" class="
+                relative
+                w-full
+                h-full
+                object-cover
+                rounded-full
+                border-4
+                border-white
+                shadow-2xl
+              ">
+
+                        </div>
+
+
+                        <!-- Name -->
+                        <h3 class="
+            mt-5
+            text-xl
+            sm:text-2xl
+            font-bold
+            text-white
+          ">
+                            Dhanbir Ram Sharki
+                        </h3>
+
+                        <p class="
+            mt-1
+            text-blue-100
+            text-sm
+            sm:text-base
+            font-medium
+          ">
+                            Principal
+                        </p>
+
+
+                        <!-- Badge -->
+                        <div class="
+            mt-4
+            inline-flex
+            items-center
+            gap-2
+            px-4
+            py-2
+            rounded-full
+            bg-white/10
+            border
+            border-white/20
+            text-white
+            text-xs
+            sm:text-sm
+          ">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            School Leadership
+                        </div>
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div class="lg:col-span-8 text-white">
+
+                        <!-- Heading -->
+                        <div class="flex items-center gap-3 mb-5">
+
+                            <div class="
+              w-11
+              h-11
+              flex
+              items-center
+              justify-center
+              rounded-xl
+              bg-white/10
+              border
+              border-white/20
+              shrink-0
+            ">
+                                <i class="fa-solid fa-quote-left text-lg"></i>
+                            </div>
+
+                            <div>
+
+                                <p class="
+                text-blue-200
+                text-xs
+                sm:text-sm
+                uppercase
+                tracking-widest
+                font-semibold
+              ">
+                                    Principal's Message
+                                </p>
+
+                                <h2 class="
+                text-2xl
+                sm:text-3xl
+                font-bold
+              ">
+                                    Welcome to Kulau Secondary School
+                                </h2>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Message Text -->
+                        <div class="
+            text-blue-50
+            text-sm
+            sm:text-base
+            lg:text-[17px]
+            leading-7
+            sm:leading-8
+            text-justify
+          ">
+
+                            <p class="mb-4">
+                                कुलाउ माध्यमिक विद्यालयमा यहाँहरूलाई हार्दिक स्वागत गर्दछु।
+                                हाम्रो विद्यालय विद्यार्थीहरूलाई गुणस्तरीय, व्यवहारिक र
+                                जीवनोपयोगी शिक्षा प्रदान गर्ने उद्देश्यका साथ निरन्तर अघि
+                                बढिरहेको छ। हामी शिक्षा केवल पाठ्यपुस्तक र परीक्षामा सीमित
+                                नभई विद्यार्थीको ज्ञान, सीप, अनुशासन, चरित्र, आत्मविश्वास
+                                र सिर्जनशीलताको विकास गर्ने माध्यम हो भन्ने विश्वास गर्छौँ।
+                            </p>
+
+                            <p class="mb-4">
+                                हाम्रा योग्य तथा समर्पित शिक्षकहरू, आधुनिक शिक्षण विधि र
+                                सकारात्मक सिकाइ वातावरणमार्फत प्रत्येक विद्यार्थीको क्षमता
+                                र प्रतिभालाई उजागर गर्ने प्रयास गरिरहेका छौँ। विद्यालयमा
+                                शैक्षिक गतिविधिका साथै खेलकुद, अतिरिक्त क्रियाकलाप, सामाजिक
+                                तथा सिर्जनात्मक कार्यक्रमहरूलाई पनि प्राथमिकता दिइन्छ।
+                            </p>
+
+                            <p>
+                                विद्यार्थीहरूलाई भविष्यका चुनौतीहरूको सामना गर्न सक्षम,
+                                जिम्मेवार, अनुशासित र असल नागरिकका रूपमा विकास गर्नु हाम्रो
+                                प्रमुख लक्ष्य हो। यस यात्रामा शिक्षक, अभिभावक, विद्यार्थी र
+                                समुदायबीचको सहकार्य अत्यन्त महत्वपूर्ण छ।
+                            </p>
+
+                        </div>
+
+
+                        <!-- Signature -->
+                        <div class="
+            mt-6
+            pt-5
+            border-t
+            border-white/20
+            flex
+            items-center
+            justify-between
+            gap-4
+          ">
+
+                            <div>
+                                <p class="font-semibold text-white">
+                                    Dhanbir Ram Sharki
+                                </p>
+
+                                <p class="text-xs text-blue-200 mt-1">
+                                    Principal, Kulau Secondary School
+                                </p>
+                            </div>
+
+                            <i class="
+              fa-solid
+              fa-quote-right
+              text-3xl
+              text-white/20
+            "></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-------------Principle Sir End------------>
+
+
+    <!--------------Our Vision start------------>
+
+    <section class="w-full bg-gray-50 py-12 sm:py-16 lg:py-20">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="
+      grid
+      grid-cols-1
+      lg:grid-cols-2
+      gap-6
+      lg:gap-8
+      items-stretch
+    ">
+
+
+                <!-- Vision Content -->
+                <div class="
+        relative
+        overflow-hidden
+        bg-white
+        rounded-2xl
+        sm:rounded-3xl
+        shadow-lg
+        border
+        border-gray-100
+        p-6
+        sm:p-8
+        lg:p-10
+        group
+      ">
+
+                    <!-- Decorative Circle -->
+                    <div class="
+          absolute
+          -top-16
+          -right-16
+          w-40
+          h-40
+          rounded-full
+          bg-blue-50
+          group-hover:scale-125
+          transition-transform
+          duration-500
+        "></div>
+
+
+                    <!-- Icon -->
+                    <div class="
+          relative
+          z-10
+          w-16
+          h-16
+          flex
+          items-center
+          justify-center
+          rounded-2xl
+          bg-blue-100
+          text-blue-600
+          shadow-sm
+        ">
+
+                        <i class="fa-solid fa-eye text-2xl"></i>
+
+                    </div>
+
+
+                    <!-- Heading -->
+                    <div class="relative z-10 mt-6">
+
+                        <span class="
+            text-xs
+            sm:text-sm
+            font-semibold
+            uppercase
+            tracking-widest
+            text-blue-600
+          ">
+                            Our Future
+                        </span>
+
+                        <h2 class="
+            mt-2
+            text-3xl
+            sm:text-4xl
+            lg:text-5xl
+            font-bold
+            italic
+            text-gray-900
+          ">
+                            Our Vision
+                        </h2>
+
+                        <div class="flex items-center gap-2 mt-4">
+
+                            <span class="w-12 h-[3px] rounded-full bg-blue-600"></span>
+
+                            <span class="w-3 h-3 rounded-full bg-blue-200"></span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Vision Text -->
+                    <p class="
+          relative
+          z-10
+          mt-6
+          text-gray-600
+          text-sm
+          sm:text-base
+          lg:text-lg
+          leading-7
+          sm:leading-8
+          text-justify
+        ">
+                        हामी कुलाउ माध्यमिक विद्यालयलाई एक गतिशील र प्रेरणादायी शैक्षिक संस्थाका रूपमा विकास गर्ने
+                        परिकल्पना गर्दछौँ, जसले शैक्षिक समुदायका लागि उत्कृष्ट उदाहरण प्रस्तुत गर्न सकोस्। हामी प्रत्येक
+                        विद्यार्थीले आफ्नो ज्ञान, सीप, सिर्जनशीलता र आत्मविश्वासको विकास गर्न सक्ने उत्कृष्ट सिकाइ
+                        वातावरण प्रदान गर्न प्रतिबद्ध छौँ।
+                    </p>
+
+
+                    <p class="
+          relative
+          z-10
+          mt-4
+          text-gray-600
+          text-sm
+          sm:text-base
+          lg:text-lg
+          leading-7
+          sm:leading-8
+          text-justify
+        ">
+                        हाम्रो दृष्टिकोण विद्यार्थीहरूलाई जटिल, निरन्तर परिवर्तनशील तथा बढ्दो रूपमा एकअर्कासँग जोडिँदै
+                        गएको संसारमा उत्कृष्टता हासिल गर्दै सफल र सक्षम बन्न सशक्त बनाउनु हो। साथै, उनीहरूलाई जिम्मेवार,
+                        सक्षम र समाज तथा राष्ट्रप्रति उत्तरदायी नागरिकका रूपमा विकास गर्नु हाम्रो लक्ष्य हो।
+                    </p>
+
+
+                    <!-- Vision Points -->
+                    <div class="
+          relative
+          z-10
+          grid
+          grid-cols-1
+          sm:grid-cols-2
+          gap-3
+          mt-7
+        ">
+
+                        <div class="
+            flex
+            items-center
+            gap-3
+            p-3
+            rounded-xl
+            bg-blue-50
+            text-gray-700
+          ">
+                            <i class="fa-solid fa-check text-blue-600"></i>
+                            <span class="text-sm font-medium">
+                                Quality Education
+                            </span>
+                        </div>
+
+                        <div class="
+            flex
+            items-center
+            gap-3
+            p-3
+            rounded-xl
+            bg-blue-50
+            text-gray-700
+          ">
+                            <i class="fa-solid fa-check text-blue-600"></i>
+                            <span class="text-sm font-medium">
+                                Student Excellence
+                            </span>
+                        </div>
+
+                        <div class="
+            flex
+            items-center
+            gap-3
+            p-3
+            rounded-xl
+            bg-blue-50
+            text-gray-700
+          ">
+                            <i class="fa-solid fa-check text-blue-600"></i>
+                            <span class="text-sm font-medium">
+                                Innovation & Creativity
+                            </span>
+                        </div>
+
+                        <div class="
+            flex
+            items-center
+            gap-3
+            p-3
+            rounded-xl
+            bg-blue-50
+            text-gray-700
+          ">
+                            <i class="fa-solid fa-check text-blue-600"></i>
+                            <span class="text-sm font-medium">
+                                Responsible Citizens
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Vision Image -->
+                <div class="
+        relative
+        overflow-hidden
+        rounded-2xl
+        sm:rounded-3xl
+        shadow-lg
+        min-h-[300px]
+        sm:min-h-[400px]
+        lg:min-h-full
+        group
+      ">
+
+                    <img src="img/img1.png" alt="Kulau Secondary School Students" class="
+            absolute
+            inset-0
+            w-full
+            h-full
+            object-cover
+            transition-transform
+            duration-700
+            group-hover:scale-105
+          ">
+
+
+                    <!-- Image Overlay -->
+                    <div class="
+          absolute
+          inset-0
+          bg-gradient-to-t
+          from-black/70
+          via-black/10
+          to-transparent
+        "></div>
+
+
+                    <!-- Image Content -->
+                    <div class="
+          absolute
+          bottom-0
+          left-0
+          right-0
+          p-6
+          sm:p-8
+          text-white
+        ">
+
+                        <div class="
+            inline-flex
+            items-center
+            gap-2
+            px-3
+            py-1.5
+            rounded-full
+            bg-white/20
+            backdrop-blur-md
+            text-xs
+            font-medium
+          ">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Building the Future
+                        </div>
+
+                        <h3 class="
+            mt-3
+            text-2xl
+            sm:text-3xl
+            font-bold
+          ">
+                            Inspiring Young Minds
+                        </h3>
+
+                        <p class="
+            mt-2
+            text-sm
+            text-gray-200
+          ">
+                            Empowering students with knowledge, confidence and purpose.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--------------Our vision end------------>
+
+
+ <!-------------Our Core Values Start-------------->
+ <!-- ================= हाम्रो उद्देश्य ================= -->
+<section class="w-full bg-gray-50 py-12 sm:py-16 lg:py-20">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-10 sm:mb-12">
+
+      <span class="
+        inline-flex
+        items-center
+        gap-2
+        px-4 py-2
+        rounded-full
+        bg-yellow-100
+        text-yellow-700
+        text-sm
+        font-semibold
+      ">
+        <i class="fa-solid fa-bullseye"></i>
+        हाम्रो उद्देश्य
+      </span>
+
+      <h2 class="
+        mt-4
+        text-3xl
+        sm:text-4xl
+        lg:text-5xl
+        font-bold
+        text-gray-900
+      ">
+        हाम्रो लक्ष्य र प्रतिबद्धता
+      </h2>
+
+      <p class="
+        mt-3
+        max-w-2xl
+        mx-auto
+        text-sm
+        sm:text-base
+        text-gray-500
+        leading-7
+      ">
+        गुणस्तरीय शिक्षा, असल चरित्र र उज्ज्वल भविष्यका लागि
+        हाम्रो निरन्तर प्रयास।
+      </p>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="
+      grid
+      grid-cols-1
+      lg:grid-cols-2
+      gap-6
+      lg:gap-8
+      items-stretch
+    ">
+
+
+      <!-- ================= IMAGE ================= -->
+      <div class="
+        relative
+        overflow-hidden
+        rounded-2xl
+        sm:rounded-3xl
+        min-h-[320px]
+        sm:min-h-[430px]
+        lg:min-h-[580px]
+        shadow-xl
+        group
+      ">
+
+        <img
+          src="img/img1.png"
+          alt="कुलाउ माध्यमिक विद्यालय"
+          class="
+            absolute
+            inset-0
+            w-full
+            h-full
+            object-cover
+            transition-transform
+            duration-700
+            group-hover:scale-105
+          "
+        >
+
+        <!-- Image Overlay -->
+        <div class="
+          absolute
+          inset-0
+          bg-gradient-to-t
+          from-black/75
+          via-black/20
+          to-transparent
+        "></div>
+
+
+        <!-- Image Content -->
+        <div class="
+          absolute
+          bottom-0
+          left-0
+          right-0
+          p-6
+          sm:p-8
+          text-white
+        ">
+
+          <div class="
+            inline-flex
+            items-center
+            gap-2
+            px-4
+            py-2
+            rounded-full
+            bg-white/20
+            backdrop-blur-md
+            border
+            border-white/20
+            text-xs
+            sm:text-sm
+          ">
+            <i class="fa-solid fa-school"></i>
+            कुलाउ माध्यमिक विद्यालय
+          </div>
+
+          <h3 class="
+            mt-4
+            text-2xl
+            sm:text-3xl
+            font-bold
+          ">
+            शिक्षासँगै संस्कार र ज्ञान
+          </h3>
+
+          <p class="
+            mt-2
+            text-sm
+            sm:text-base
+            text-gray-200
+          ">
+            विद्यार्थीको उज्ज्वल भविष्य निर्माण हाम्रो प्रमुख प्राथमिकता हो।
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- ================= CONTENT ================= -->
+      <div class="
+        relative
+        overflow-hidden
+        bg-white
+        rounded-2xl
+        sm:rounded-3xl
+        shadow-xl
+        border
+        border-gray-100
+        p-6
+        sm:p-8
+        lg:p-10
+      ">
+
+        <!-- Decorative Circle -->
+        <div class="
+          absolute
+          -top-20
+          -right-20
+          w-48
+          h-48
+          rounded-full
+          bg-yellow-50
+        "></div>
+
+        <div class="
+          absolute
+          -bottom-20
+          -left-20
+          w-48
+          h-48
+          rounded-full
+          bg-blue-50
+        "></div>
+
+
+        <!-- Icon -->
+        <div class="
+          relative
+          z-10
+          w-16
+          h-16
+          flex
+          items-center
+          justify-center
+          rounded-2xl
+          bg-yellow-100
+          text-yellow-700
+          shadow-sm
+        ">
+          <i class="fa-solid fa-bullseye text-2xl"></i>
+        </div>
+
+
+        <!-- Heading -->
+        <div class="relative z-10 mt-6">
+
+          <span class="
+            text-sm
+            font-semibold
+            text-yellow-600
+          ">
+            हाम्रो प्रतिबद्धता
+          </span>
+
+          <h2 class="
+            mt-2
+            text-3xl
+            sm:text-4xl
+            font-bold
+            text-rose-800
+          ">
+            हाम्रो उद्देश्य
+          </h2>
+
+          <div class="flex items-center gap-2 mt-4">
+
+            <span class="
+              w-14
+              h-1
+              rounded-full
+              bg-rose-700
+            "></span>
+
+            <span class="
+              w-3
+              h-3
+              rounded-full
+              bg-yellow-400
+            "></span>
+
+          </div>
+
+        </div>
+
+
+        <!-- Paragraph -->
+        <div class="
+          relative
+          z-10
+          mt-6
+          space-y-4
+          text-gray-600
+          text-sm
+          sm:text-base
+          lg:text-[17px]
+          leading-7
+          sm:leading-8
+          text-justify
+        ">
+
+          <p>
+            कुलाउ माध्यमिक विद्यालयमा हामी इमानदारी, सत्यनिष्ठा र
+            उत्कृष्टताको माध्यमबाट जीवनभर सिकिरहने विद्यार्थीहरूको
+            विकास गर्न प्रतिबद्ध छौँ। हामी शैक्षिक उपलब्धि, व्यक्तिगत
+            विकास तथा सुदृढ नैतिक मूल्यहरूलाई प्रोत्साहन गर्ने सहयोगी
+            र समृद्ध शैक्षिक वातावरण प्रदान गर्दछौँ।
+          </p>
+
+          <p>
+            हाम्रो उद्देश्य विद्यार्थीहरूलाई आत्मविश्वासी, सहृदयी,
+            अनुशासित र जिम्मेवार व्यक्तिका रूपमा विकास गर्नु हो।
+            उनीहरूले आफ्नो ज्ञान, सीप र प्रतिभाको सदुपयोग गर्दै
+            समाज तथा राष्ट्रको विकासमा सकारात्मक योगदान पुर्‍याउन
+            सकून् भन्ने हाम्रो चाहना हो।
+          </p>
+
+          <p>
+            निरन्तर परिवर्तनशील विश्वका चुनौतीहरूको सामना गर्न
+            सक्षम बनाउँदै विद्यार्थीहरूलाई उज्ज्वल भविष्यका लागि
+            तयार गर्नु नै हाम्रो प्रमुख उद्देश्य हो।
+          </p>
+
+        </div>
+
+
+        <!-- Features -->
+        <div class="
+          relative
+          z-10
+          grid
+          grid-cols-1
+          sm:grid-cols-2
+          gap-3
+          mt-7
+        ">
+
+          <!-- Item -->
+          <div class="
+            flex
+            items-center
+            gap-3
+            p-4
+            rounded-xl
+            bg-blue-50
+            border
+            border-blue-100
+            hover:shadow-md
+            transition
+          ">
+            <div class="
+              w-9
+              h-9
+              rounded-lg
+              bg-blue-600
+              text-white
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <span class="text-sm font-semibold text-gray-700">
+              गुणस्तरीय शिक्षा
+            </span>
+          </div>
+
+
+          <!-- Item -->
+          <div class="
+            flex
+            items-center
+            gap-3
+            p-4
+            rounded-xl
+            bg-green-50
+            border
+            border-green-100
+            hover:shadow-md
+            transition
+          ">
+            <div class="
+              w-9
+              h-9
+              rounded-lg
+              bg-green-600
+              text-white
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <span class="text-sm font-semibold text-gray-700">
+              असल संस्कार
+            </span>
+          </div>
+
+
+          <!-- Item -->
+          <div class="
+            flex
+            items-center
+            gap-3
+            p-4
+            rounded-xl
+            bg-purple-50
+            border
+            border-purple-100
+            hover:shadow-md
+            transition
+          ">
+            <div class="
+              w-9
+              h-9
+              rounded-lg
+              bg-purple-600
+              text-white
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-lightbulb"></i>
+            </div>
+
+            <span class="text-sm font-semibold text-gray-700">
+              सिर्जनशील विकास
+            </span>
+          </div>
+
+
+          <!-- Item -->
+          <div class="
+            flex
+            items-center
+            gap-3
+            p-4
+            rounded-xl
+            bg-orange-50
+            border
+            border-orange-100
+            hover:shadow-md
+            transition
+          ">
+            <div class="
+              w-9
+              h-9
+              rounded-lg
+              bg-orange-600
+              text-white
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-users"></i>
+            </div>
+
+            <span class="text-sm font-semibold text-gray-700">
+              जिम्मेवार नागरिक
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  <!-------------Our Core Values End-------------->
+
+
+    <!-----------Programs Start------->
+<section class="w-full bg-gray-50 py-14 sm:py-16 lg:py-20">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Heading -->
+    <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+
+      <span class="
+        inline-flex
+        items-center
+        gap-2
+        px-4 py-2
+        rounded-full
+        bg-blue-50
+        text-blue-600
+        text-xs
+        sm:text-sm
+        font-semibold
+      ">
+        <i class="fa-solid fa-graduation-cap"></i>
+        शैक्षिक कार्यक्रमहरू
+      </span>
+
+      <h2 class="
+        mt-4
+        text-3xl
+        sm:text-4xl
+        lg:text-5xl
+        font-bold
+        text-gray-900
+      ">
+        हाम्रा कार्यक्रमहरू
+      </h2>
+
+      <p class="
+        mt-3
+        text-sm
+        sm:text-base
+        text-gray-500
+        leading-7
+      ">
+        विद्यार्थीहरूको ज्ञान, सीप, आत्मविश्वास र चरित्र विकासका लागि
+        गुणस्तरीय तथा समावेशी शैक्षिक वातावरण प्रदान गर्दछौँ।
+      </p>
+
+      <div class="flex justify-center items-center gap-2 mt-5">
+
+        <span class="w-12 h-[3px] bg-blue-600 rounded-full"></span>
+
+        <span class="w-3 h-3 bg-blue-200 rounded-full"></span>
+
+        <span class="w-12 h-[3px] bg-blue-600 rounded-full"></span>
+
+      </div>
+
+    </div>
+
+
+    <!-- Programs Grid -->
+    <div class="
+      grid
+      grid-cols-1
+      sm:grid-cols-2
+      lg:grid-cols-3
+      gap-6
+      lg:gap-8
+    ">
+
+
+      <!-- ================= पूर्व प्राथमिक ================= -->
+      <div class="
+        group
+        bg-white
+        rounded-2xl
+        sm:rounded-3xl
+        overflow-hidden
+        border
+        border-gray-100
+        shadow-md
+        hover:shadow-xl
+        transition-all
+        duration-300
+        hover:-translate-y-2
+      ">
+
+        <!-- Image -->
+        <div class="relative h-56 sm:h-60 overflow-hidden">
+
+          <img
+            src="img/img7.jpg"
+            alt="पूर्व प्राथमिक तह"
+            class="
+              w-full
+              h-full
+              object-cover
+              transition-transform
+              duration-700
+              group-hover:scale-110
+            "
+          >
+
+          <div class="
+            absolute
+            inset-0
+            bg-gradient-to-t
+            from-black/60
+            via-transparent
+            to-transparent
+          "></div>
+
+          <span class="
+            absolute
+            top-4
+            left-4
+            w-10
+            h-10
+            rounded-xl
+            bg-white/90
+            backdrop-blur-sm
+            flex
+            items-center
+            justify-center
+            text-blue-600
+            font-bold
+          ">
+            ०१
+          </span>
+
+        </div>
+
+
+        <!-- Content -->
+        <div class="p-6">
+
+          <div class="flex items-center gap-3 mb-4">
+
+            <div class="
+              w-11
+              h-11
+              rounded-xl
+              bg-blue-50
+              text-blue-600
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-child text-lg"></i>
+            </div>
+
+            <h3 class="
+              text-xl
+              font-bold
+              text-gray-900
+            ">
+              पूर्व प्राथमिक तह
+            </h3>
+
+          </div>
+
+          <p class="
+            text-sm
+            sm:text-base
+            text-gray-500
+            leading-7
+          ">
+            बालबालिकाको प्रारम्भिक विकासलाई ध्यानमा राखी रमाइलो तथा
+            सिर्जनात्मक सिकाइ, भाषा विकास, ध्वनि पहिचान र सर्वाङ्गीण
+            विकासमा विशेष जोड दिइन्छ।
+          </p>
+
+
+          <a
+            href="#"
+            class="
+              inline-flex
+              items-center
+              gap-2
+              mt-5
+              text-blue-600
+              font-semibold
+              text-sm
+              hover:gap-3
+              transition-all
+            "
+          >
+            थप जानकारी
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- ================= प्राथमिक तह ================= -->
+      <div class="
+        group
+        bg-white
+        rounded-2xl
+        sm:rounded-3xl
+        overflow-hidden
+        border
+        border-gray-100
+        shadow-md
+        hover:shadow-xl
+        transition-all
+        duration-300
+        hover:-translate-y-2
+      ">
+
+        <!-- Image -->
+        <div class="relative h-56 sm:h-60 overflow-hidden">
+
+          <img
+            src="img/program img2.jpg"
+            alt="प्राथमिक तह"
+            class="
+              w-full
+              h-full
+              object-cover
+              transition-transform
+              duration-700
+              group-hover:scale-110
+            "
+          >
+
+          <div class="
+            absolute
+            inset-0
+            bg-gradient-to-t
+            from-black/60
+            via-transparent
+            to-transparent
+          "></div>
+
+          <span class="
+            absolute
+            top-4
+            left-4
+            w-10
+            h-10
+            rounded-xl
+            bg-white/90
+            backdrop-blur-sm
+            flex
+            items-center
+            justify-center
+            text-green-600
+            font-bold
+          ">
+            ०२
+          </span>
+
+        </div>
+
+
+        <!-- Content -->
+        <div class="p-6">
+
+          <div class="flex items-center gap-3 mb-4">
+
+            <div class="
+              w-11
+              h-11
+              rounded-xl
+              bg-green-50
+              text-green-600
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-book-open text-lg"></i>
+            </div>
+
+            <h3 class="
+              text-xl
+              font-bold
+              text-gray-900
+            ">
+              प्राथमिक तह
+            </h3>
+
+          </div>
+
+          <p class="
+            text-sm
+            sm:text-base
+            text-gray-500
+            leading-7
+          ">
+            प्राथमिक तहमा विद्यार्थीहरूको भाषा, गणित तथा आधारभूत ज्ञानको
+            विकाससँगै परियोजनामूलक सिकाइ, सिर्जनात्मक गतिविधि र अतिरिक्त
+            क्रियाकलापमा विशेष ध्यान दिइन्छ।
+          </p>
+
+
+          <a
+            href="#"
+            class="
+              inline-flex
+              items-center
+              gap-2
+              mt-5
+              text-green-600
+              font-semibold
+              text-sm
+              hover:gap-3
+              transition-all
+            "
+          >
+            थप जानकारी
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- ================= माध्यमिक तह ================= -->
+      <div class="
+        group
+        bg-white
+        rounded-2xl
+        sm:rounded-3xl
+        overflow-hidden
+        border
+        border-gray-100
+        shadow-md
+        hover:shadow-xl
+        transition-all
+        duration-300
+        hover:-translate-y-2
+      ">
+
+        <!-- Image -->
+        <div class="relative h-56 sm:h-60 overflow-hidden">
+
+          <img
+            src="img/program img 3.jpg"
+            alt="माध्यमिक तह"
+            class="
+              w-full
+              h-full
+              object-cover
+              transition-transform
+              duration-700
+              group-hover:scale-110
+            "
+          >
+
+          <div class="
+            absolute
+            inset-0
+            bg-gradient-to-t
+            from-black/60
+            via-transparent
+            to-transparent
+          "></div>
+
+          <span class="
+            absolute
+            top-4
+            left-4
+            w-10
+            h-10
+            rounded-xl
+            bg-white/90
+            backdrop-blur-sm
+            flex
+            items-center
+            justify-center
+            text-purple-600
+            font-bold
+          ">
+            ०३
+          </span>
+
+        </div>
+
+
+        <!-- Content -->
+        <div class="p-6">
+
+          <div class="flex items-center gap-3 mb-4">
+
+            <div class="
+              w-11
+              h-11
+              rounded-xl
+              bg-purple-50
+              text-purple-600
+              flex
+              items-center
+              justify-center
+              shrink-0
+            ">
+              <i class="fa-solid fa-school text-lg"></i>
+            </div>
+
+            <h3 class="
+              text-xl
+              font-bold
+              text-gray-900
+            ">
+              माध्यमिक तह
+            </h3>
+
+          </div>
+
+          <p class="
+            text-sm
+            sm:text-base
+            text-gray-500
+            leading-7
+          ">
+            माध्यमिक तहमा विद्यार्थीहरूलाई उच्च शिक्षाका लागि तयार पार्दै
+            सुदृढ शैक्षिक आधार, व्यावहारिक ज्ञान, नेतृत्व क्षमता तथा
+            अतिरिक्त क्रियाकलापको अवसर प्रदान गरिन्छ।
+          </p>
+
+
+          <a
+            href="#"
+            class="
+              inline-flex
+              items-center
+              gap-2
+              mt-5
+              text-purple-600
+              font-semibold
+              text-sm
+              hover:gap-3
+              transition-all
+            "
+          >
+            थप जानकारी
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Bottom Button -->
+    <div class="text-center mt-10">
+
+      <a
+        href="#programs"
+        class="
+          inline-flex
+          items-center
+          gap-2
+          px-6
+          py-3
+          rounded-xl
+          bg-blue-600
+          text-white
+          text-sm
+          font-semibold
+          shadow-md
+          hover:bg-blue-700
+          hover:shadow-lg
+          transition
+          duration-300
+        "
+      >
+        सबै कार्यक्रमहरू हेर्नुहोस्
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+  <!-----------Programs End------->
+
+
+  
+  <!----------Slider Start------------>
+<section class="w-full bg-gray-50 py-14 sm:py-16 lg:py-20">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Heading -->
+    <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+
+      <span class="
+        inline-flex
+        items-center
+        gap-2
+        px-4 py-2
+        rounded-full
+        bg-rose-50
+        text-rose-700
+        text-sm
+        font-semibold
+      ">
+        <i class="fa-solid fa-images"></i>
+        विद्यालयका झलकहरू
+      </span>
+
+      <h2 class="
+        mt-4
+        text-3xl
+        sm:text-4xl
+        lg:text-5xl
+        font-bold
+        text-gray-900
+      ">
+        हाम्रो ग्यालरी
+      </h2>
+
+      <p class="
+        mt-3
+        text-sm
+        sm:text-base
+        text-gray-500
+        leading-7
+      ">
+        विद्यालयका विभिन्न शैक्षिक, सांस्कृतिक, खेलकुद तथा
+        अतिरिक्त क्रियाकलापका केही स्मरणीय झलकहरू।
+      </p>
+
+      <!-- Divider -->
+      <div class="flex justify-center items-center gap-2 mt-5">
+
+        <span class="w-12 h-[3px] bg-rose-700 rounded-full"></span>
+
+        <span class="w-3 h-3 bg-yellow-400 rounded-full"></span>
+
+        <span class="w-12 h-[3px] bg-rose-700 rounded-full"></span>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================= SWIPER ================= -->
+    <div class="relative">
+
+      <div class="swiper mySwiper overflow-hidden">
+
+        <div class="swiper-wrapper pb-12">
+
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="img/img.8.jpg"
+                  alt="विद्यालयको गतिविधि"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    विद्यालयका गतिविधिहरू
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    सिकाइका सुन्दर क्षणहरू
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="img/img3.jpg"
+                  alt="शैक्षिक कार्यक्रम"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    शैक्षिक कार्यक्रम
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    ज्ञान र सीपको विकास
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="img/img4.jpg"
+                  alt="विद्यालय कार्यक्रम"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    विशेष कार्यक्रम
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    सहकार्य र सहभागिता
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 4 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="img/img6.jpg"
+                  alt="विद्यालयका विद्यार्थी"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    विद्यार्थी जीवन
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    खुसी र सिर्जनशीलता
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 5 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="https://scontent.fktm21-2.fna.fbcdn.net/v/t39.30808-6/659143784_1514889017308584_3850578483003819454_n.jpg"
+                  alt="विद्यालय कार्यक्रम"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    विद्यालय कार्यक्रम
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    सम्झनायोग्य पलहरू
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 6 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="https://scontent.fktm21-1.fna.fbcdn.net/v/t39.30808-6/656062427_1514888950641924_1515039352251678954_n.jpg"
+                  alt="विद्यालयका गतिविधि"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    अतिरिक्त क्रियाकलाप
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    प्रतिभा र क्षमता
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 7 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="img/img.2.jpg"
+                  alt="विद्यालयको कार्यक्रम"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    सांस्कृतिक कार्यक्रम
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    संस्कृति र परम्परा
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Slide 8 -->
+          <div class="swiper-slide">
+
+            <div class="
+              group
+              relative
+              overflow-hidden
+              rounded-2xl
+              sm:rounded-3xl
+              bg-white
+              shadow-md
+              hover:shadow-xl
+              transition-all
+              duration-300
+            ">
+
+              <div class="relative h-[260px] sm:h-[300px] lg:h-[340px] overflow-hidden">
+
+                <img
+                  src="img/img1.jpg"
+                  alt="विद्यालयको स्मरणीय क्षण"
+                  class="
+                    w-full
+                    h-full
+                    object-cover
+                    transition-transform
+                    duration-700
+                    group-hover:scale-110
+                  "
+                >
+
+                <div class="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-black/70
+                  via-black/10
+                  to-transparent
+                "></div>
+
+                <div class="
+                  absolute
+                  bottom-0
+                  left-0
+                  right-0
+                  p-5
+                  text-white
+                ">
+                  <p class="text-sm font-medium">
+                    स्मरणीय क्षण
+                  </p>
+
+                  <h3 class="text-xl font-bold mt-1">
+                    हाम्रो विद्यालय, हाम्रो गौरव
+                  </h3>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Pagination -->
+        <div class="
+          swiper-pagination
+          !bottom-0
+        "></div>
+
+      </div>
+
+
+      <!-- Previous Button -->
+      <div class="
+        swiper-button-prev
+        !hidden
+        sm:!flex
+        !w-11
+        !h-11
+        !rounded-full
+        !bg-white
+        !shadow-lg
+        !text-blue-600
+        after:!text-lg
+        hover:!bg-blue-600
+        hover:!text-white
+        transition
+      "></div>
+
+
+      <!-- Next Button -->
+      <div class="
+        swiper-button-next
+        !hidden
+        sm:!flex
+        !w-11
+        !h-11
+        !rounded-full
+        !bg-white
+        !shadow-lg
+        !text-blue-600
+        after:!text-lg
+        hover:!bg-blue-600
+        hover:!text-white
+        transition
+      "></div>
+
+    </div>
+
+
+    <!-- Bottom Button -->
+    <div class="text-center mt-10">
+
+      <a
+        href="#gallery"
+        class="
+          inline-flex
+          items-center
+          gap-2
+          px-6
+          py-3
+          rounded-xl
+          bg-rose-700
+          text-white
+          text-sm
+          font-semibold
+          shadow-md
+          hover:bg-rose-800
+          hover:shadow-lg
+          transition
+        "
+      >
+        सम्पूर्ण ग्यालरी हेर्नुहोस्
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+
+
+<!-- ================= SWIPER JS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+<script>
+
+  const swiper = new Swiper(".mySwiper", {
+
+    /* Desktop */
+    slidesPerView: 3,
+
+    spaceBetween: 24,
+
+    loop: true,
+
+    speed: 700,
+
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+    },
+
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    /* Responsive */
+    breakpoints: {
+
+      /* Mobile */
+      0: {
+        slidesPerView: 1,
+        spaceBetween: 16,
+      },
+
+      /* Small Tablet */
+      640: {
+        slidesPerView: 2,
+        spaceBetween: 20,
+      },
+
+      /* Desktop */
+      1024: {
+        slidesPerView: 3,
+        spaceBetween: 24,
+      }
+
+    }
+
+  });
+
+</script>
+<!----------Slider end------------>
+
+
+<!----------Our Blogs----------->
+<section class="w-full bg-gray-50 py-14 sm:py-16 lg:py-20">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Heading -->
+    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+
+      <span class="
+        inline-flex
+        items-center
+        gap-2
+        px-4 py-2
+        rounded-full
+        bg-orange-50
+        text-orange-600
+        text-sm
+        font-semibold
+      ">
+        <i class="fa-solid fa-newspaper"></i>
+        लेख तथा समाचार
+      </span>
+
+      <h2 class="
+        mt-4
+        text-3xl
+        sm:text-4xl
+        lg:text-5xl
+        font-bold
+        text-gray-900
+      ">
+        हाम्रा लेखहरू
+      </h2>
+
+      <p class="
+        mt-3
+        text-sm
+        sm:text-base
+        text-gray-500
+        leading-7
+      ">
+        विद्यालयका गतिविधि, शिक्षा, विद्यार्थी विकास तथा
+        उपयोगी जानकारीसँग सम्बन्धित नवीनतम लेखहरू।
+      </p>
+
+      <div class="flex justify-center items-center gap-2 mt-5">
+        <span class="w-12 h-[3px] bg-orange-500 rounded-full"></span>
+        <span class="w-3 h-3 bg-orange-200 rounded-full"></span>
+        <span class="w-12 h-[3px] bg-orange-500 rounded-full"></span>
+      </div>
+
+    </div>
+
+
+    <!-- ================= BLOG GRID ================= -->
+    <div class="
+      grid
+      grid-cols-1
+      lg:grid-cols-3
+      gap-6
+      lg:gap-8
+    ">
+
+
+      <!-- ================= LEFT BLOG LIST ================= -->
+      <div class="lg:col-span-2 space-y-5">
+
+
+        <!-- Blog Item 1 -->
+        <article class="
+          group
+          bg-white
+          rounded-2xl
+          overflow-hidden
+          border
+          border-gray-100
+          shadow-sm
+          hover:shadow-lg
+          transition
+          duration-300
+        ">
+
+          <div class="
+            flex
+            flex-col
+            sm:flex-row
+          ">
+
+            <!-- Image -->
+            <div class="
+              sm:w-52
+              lg:w-60
+              h-52
+              sm:h-auto
+              shrink-0
+              overflow-hidden
+            ">
+
+              <img
+                src="img/our img.1.jpg"
+                alt="कक्षाकोठाको महत्वपूर्ण पक्ष"
+                class="
+                  w-full
+                  h-full
+                  object-cover
+                  transition-transform
+                  duration-500
+                  group-hover:scale-105
+                "
+              >
+
+            </div>
+
+
+            <!-- Content -->
+            <div class="p-5 sm:p-6 flex flex-col justify-center">
+
+              <div class="
+                flex
+                items-center
+                gap-2
+                text-xs
+                text-orange-500
+                font-medium
+                mb-2
+              ">
+                <i class="fa-solid fa-calendar-days"></i>
+                शैक्षिक लेख
+              </div>
+
+              <h3 class="
+                text-xl
+                font-bold
+                text-gray-900
+                group-hover:text-orange-600
+                transition
+              ">
+                कक्षाकोठामा ध्यान दिनुपर्ने महत्वपूर्ण कुराहरू
+              </h3>
+
+              <p class="
+                mt-2
+                text-sm
+                text-gray-500
+                leading-6
+                line-clamp-2
+              ">
+                प्रभावकारी सिकाइका लागि कक्षाकोठाको वातावरण,
+                विद्यार्थीको सहभागिता र शिक्षकको भूमिकाले
+                महत्वपूर्ण योगदान पुर्‍याउँछ।
+              </p>
+
+              <a
+                href="#"
+                class="
+                  inline-flex
+                  items-center
+                  gap-2
+                  mt-4
+                  text-blue-600
+                  text-sm
+                  font-semibold
+                  hover:gap-3
+                  transition-all
+                "
+              >
+                थप पढ्नुहोस्
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- Blog Item 2 -->
+        <article class="
+          group
+          bg-white
+          rounded-2xl
+          overflow-hidden
+          border
+          border-gray-100
+          shadow-sm
+          hover:shadow-lg
+          transition
+          duration-300
+        ">
+
+          <div class="flex flex-col sm:flex-row">
+
+            <div class="
+              sm:w-52
+              lg:w-60
+              h-52
+              sm:h-auto
+              shrink-0
+              overflow-hidden
+            ">
+
+              <img
+                src="img/our img.1.jpg"
+                alt="विद्यार्थी कल्याण कार्यक्रम"
+                class="
+                  w-full
+                  h-full
+                  object-cover
+                  transition-transform
+                  duration-500
+                  group-hover:scale-105
+                "
+              >
+
+            </div>
+
+
+            <div class="p-5 sm:p-6 flex flex-col justify-center">
+
+              <div class="
+                flex
+                items-center
+                gap-2
+                text-xs
+                text-green-600
+                font-medium
+                mb-2
+              ">
+                <i class="fa-solid fa-heart"></i>
+                विद्यार्थी विकास
+              </div>
+
+              <h3 class="
+                text-xl
+                font-bold
+                text-gray-900
+                group-hover:text-green-600
+                transition
+              ">
+                विद्यार्थीको व्यक्तिगत विकास र कल्याण
+              </h3>
+
+              <p class="
+                mt-2
+                text-sm
+                text-gray-500
+                leading-6
+                line-clamp-2
+              ">
+                विद्यार्थीको शैक्षिक सफलतासँगै मानसिक, सामाजिक र
+                व्यक्तिगत विकासमा पनि विद्यालयको महत्वपूर्ण भूमिका हुन्छ।
+              </p>
+
+              <a
+                href="#"
+                class="
+                  inline-flex
+                  items-center
+                  gap-2
+                  mt-4
+                  text-blue-600
+                  text-sm
+                  font-semibold
+                  hover:gap-3
+                  transition-all
+                "
+              >
+                थप पढ्नुहोस्
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- Blog Item 3 -->
+        <article class="
+          group
+          bg-white
+          rounded-2xl
+          overflow-hidden
+          border
+          border-gray-100
+          shadow-sm
+          hover:shadow-lg
+          transition
+          duration-300
+        ">
+
+          <div class="flex flex-col sm:flex-row">
+
+            <div class="
+              sm:w-52
+              lg:w-60
+              h-52
+              sm:h-auto
+              shrink-0
+              overflow-hidden
+            ">
+
+              <img
+                src="img/our img.1.jpg"
+                alt="विद्यालय छनोट"
+                class="
+                  w-full
+                  h-full
+                  object-cover
+                  transition-transform
+                  duration-500
+                  group-hover:scale-105
+                "
+              >
+
+            </div>
+
+
+            <div class="p-5 sm:p-6 flex flex-col justify-center">
+
+              <div class="
+                flex
+                items-center
+                gap-2
+                text-xs
+                text-purple-600
+                font-medium
+                mb-2
+              ">
+                <i class="fa-solid fa-school"></i>
+                अभिभावक जानकारी
+              </div>
+
+              <h3 class="
+                text-xl
+                font-bold
+                text-gray-900
+                group-hover:text-purple-600
+                transition
+              ">
+                विद्यालय छनोट गर्दा ध्यान दिनुपर्ने कुराहरू
+              </h3>
+
+              <p class="
+                mt-2
+                text-sm
+                text-gray-500
+                leading-6
+                line-clamp-2
+              ">
+                आफ्नो बालबालिकाका लागि उपयुक्त विद्यालय छनोट गर्दा
+                शैक्षिक गुणस्तर, वातावरण, शिक्षक तथा अन्य सुविधाहरू
+                ध्यान दिनु आवश्यक हुन्छ।
+              </p>
+
+              <a
+                href="#"
+                class="
+                  inline-flex
+                  items-center
+                  gap-2
+                  mt-4
+                  text-blue-600
+                  text-sm
+                  font-semibold
+                  hover:gap-3
+                  transition-all
+                "
+              >
+                थप पढ्नुहोस्
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+
+      <!-- ================= FEATURED BLOG ================= -->
+      <div>
+
+        <article class="
+          group
+          bg-white
+          rounded-2xl
+          sm:rounded-3xl
+          overflow-hidden
+          border
+          border-gray-100
+          shadow-md
+          hover:shadow-xl
+          transition
+          duration-300
+        ">
+
+          <!-- Featured Image -->
+          <div class="
+            relative
+            h-56
+            sm:h-64
+            overflow-hidden
+          ">
+
+            <img
+              src="https://scontent.fktm21-1.fna.fbcdn.net/v/t39.30808-6/687991900_1549121053885380_3058869759224484046_n.jpg"
+              alt="पूर्व प्राथमिक विद्यालय छनोट"
+              class="
+                w-full
+                h-full
+                object-cover
+                transition-transform
+                duration-700
+                group-hover:scale-110
+              "
+            >
+
+            <!-- Overlay -->
+            <div class="
+              absolute
+              inset-0
+              bg-gradient-to-t
+              from-black/70
+              via-black/10
+              to-transparent
+            "></div>
+
+
+            <!-- Featured Badge -->
+            <span class="
+              absolute
+              top-4
+              left-4
+              px-3
+              py-1.5
+              rounded-full
+              bg-orange-500
+              text-white
+              text-xs
+              font-semibold
+            ">
+              विशेष लेख
+            </span>
+
+
+            <div class="
+              absolute
+              bottom-0
+              left-0
+              right-0
+              p-5
+              text-white
+            ">
+
+              <p class="text-xs opacity-90">
+                शिक्षा तथा अभिभावक जानकारी
+              </p>
+
+              <h3 class="
+                mt-1
+                text-xl
+                sm:text-2xl
+                font-bold
+              ">
+                पूर्व प्राथमिक विद्यालय छनोट गर्दा
+                ध्यान दिनुपर्ने कुराहरू
+              </h3>
+
+            </div>
+
+          </div>
+
+
+          <!-- Featured Content -->
+          <div class="p-5 sm:p-6">
+
+            <p class="
+              text-sm
+              text-gray-500
+              leading-7
+            ">
+              प्रारम्भिक शिक्षाले बालबालिकाको सामाजिक तथा शैक्षिक
+              विकासमा सकारात्मक प्रभाव पार्छ। त्यसैले आफ्नो
+              बालबालिकाका लागि उपयुक्त विद्यालय छनोट गर्दा
+              गुणस्तरीय शिक्षा, सुरक्षित वातावरण, शिक्षकको क्षमता
+              र विद्यालयका सुविधाहरूलाई ध्यान दिनु आवश्यक हुन्छ।
+            </p>
+
+
+            <div class="
+              flex
+              items-center
+              justify-between
+              mt-5
+              pt-4
+              border-t
+              border-gray-100
+            ">
+
+              <div class="
+                flex
+                items-center
+                gap-2
+                text-xs
+                text-gray-400
+              ">
+                <i class="fa-regular fa-calendar"></i>
+                शैक्षिक जानकारी
+              </div>
+
+
+              <a
+                href="#"
+                class="
+                  inline-flex
+                  items-center
+                  gap-2
+                  text-orange-600
+                  font-semibold
+                  text-sm
+                  hover:gap-3
+                  transition-all
+                "
+              >
+                पढ्नुहोस्
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+
+    <!-- View All Button -->
+    <div class="text-center mt-10">
+
+      <a
+        href="#blogs"
+        class="
+          inline-flex
+          items-center
+          gap-2
+          px-6
+          py-3
+          rounded-xl
+          bg-orange-500
+          text-white
+          font-semibold
+          text-sm
+          shadow-md
+          hover:bg-orange-600
+          hover:shadow-lg
+          transition
+        "
+      >
+        सबै लेखहरू हेर्नुहोस्
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+  <!---------Our blog End------->
+
+
+   <!-- ================= FACEBOOK SECTION ================= -->
+<section class="bg-gray-50 py-16 px-4 sm:px-6 lg:px-8">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-10">
+
+      <span class="inline-flex items-center gap-2 
+                   text-blue-600 font-semibold text-sm uppercase tracking-wider">
+        <i class="fa-brands fa-facebook"></i>
+        सामाजिक सञ्जाल
+      </span>
+
+      <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-gray-800">
+        हाम्रो फेसबुक पेज
+      </h2>
+
+      <p class="mt-3 max-w-2xl mx-auto text-gray-500 text-sm sm:text-base">
+        विद्यालयका नवीनतम सूचना, समाचार, कार्यक्रम तथा गतिविधिहरूका
+        लागि हाम्रो फेसबुक पेजसँग जोडिनुहोस्।
+      </p>
+
+    </div>
+
+
+    <!-- Facebook Card -->
+    <div class="max-w-4xl mx-auto">
+
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden 
+                  border border-gray-100">
+
+        <!-- Card Header -->
+        <div class="bg-gradient-to-r from-blue-600 to-blue-700 
+                    px-5 sm:px-8 py-5">
+
+          <div class="flex items-center justify-between gap-4">
+
+            <div class="flex items-center gap-3">
+
+              <!-- Facebook Icon -->
+              <div class="w-12 h-12 rounded-full bg-white 
+                          flex items-center justify-center shadow-md">
+
+                <i class="fa-brands fa-facebook-f 
+                          text-blue-600 text-2xl"></i>
+
+              </div>
+
+              <div>
+
+                <h3 class="text-white font-bold text-lg">
+                  कुलाउ माध्यमिक विद्यालय
+                </h3>
+
+                <p class="text-blue-100 text-sm">
+                  हाम्रो आधिकारिक फेसबुक पेज
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <!-- Facebook Button -->
+            <a
+              href="https://www.facebook.com/Kulau2073"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hidden sm:inline-flex items-center gap-2
+                     bg-white text-blue-600
+                     px-4 py-2 rounded-lg
+                     font-semibold text-sm
+                     hover:bg-blue-50
+                     transition duration-300 shadow"
+            >
+              <i class="fa-brands fa-facebook"></i>
+              पेज हेर्नुहोस्
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- Facebook iframe -->
+        <div class="w-full bg-gray-100 p-2 sm:p-4">
+
+          <div class="w-full overflow-hidden rounded-2xl bg-white 
+                      shadow-inner">
+
+            <iframe
+              src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FKulau2073&tabs=timeline&width=500&height=700&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+              class="w-full h-[650px] sm:h-[700px] border-0"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen="true"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+            </iframe>
+
+          </div>
+
+        </div>
+
+
+        <!-- Bottom -->
+        <div class="px-5 sm:px-8 py-5 border-t border-gray-100
+                    flex flex-col sm:flex-row items-center 
+                    justify-between gap-4">
+
+          <p class="text-sm text-gray-500 text-center sm:text-left">
+            📢 विद्यालयका गतिविधिहरूको जानकारी फेसबुकमा प्राप्त गर्नुहोस्।
+          </p>
+
+          <a
+            href="https://www.facebook.com/Kulau2073"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2
+                   bg-blue-600 hover:bg-blue-700
+                   text-white px-5 py-2.5
+                   rounded-lg font-semibold text-sm
+                   transition duration-300 shadow-md hover:shadow-lg"
+          >
+            <i class="fa-brands fa-facebook-f"></i>
+            फलो गर्नुहोस्
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- ================= FACEBOOK SECTION END ================= -->
+
+
+
+   <!------------------------news letter start--------------->
+  <!-- ================= NEWSLETTER SECTION ================= -->
+<section class="w-full py-14 sm:py-16 lg:py-20">
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+    <div class="
+      relative
+      overflow-hidden
+      rounded-3xl
+      bg-gradient-to-r
+      from-orange-500
+      via-orange-600
+      to-rose-600
+      px-6
+      py-12
+      sm:px-10
+      lg:px-16
+      text-center
+      shadow-xl
+    ">
+
+      <!-- Decorative Circles -->
+      <div class="
+        absolute
+        -top-16
+        -right-16
+        w-40
+        h-40
+        rounded-full
+        bg-white/10
+      "></div>
+
+      <div class="
+        absolute
+        -bottom-20
+        -left-20
+        w-52
+        h-52
+        rounded-full
+        bg-white/10
+      "></div>
+
+
+      <!-- Content -->
+      <div class="relative z-10 max-w-2xl mx-auto">
+
+        <!-- Icon -->
+        <div class="
+          mx-auto
+          w-14
+          h-14
+          rounded-full
+          bg-white/20
+          backdrop-blur-sm
+          flex
+          items-center
+          justify-center
+          text-white
+          mb-5
+        ">
+          <i class="fa-regular fa-envelope text-2xl"></i>
+        </div>
+
+
+        <!-- Heading -->
+        <h2 class="
+          text-2xl
+          sm:text-3xl
+          lg:text-4xl
+          font-bold
+          text-white
+        ">
+          हाम्रो न्यूजलेटरमा सदस्य बन्नुहोस्!
+        </h2>
+
+
+        <!-- Description -->
+        <p class="
+          mt-3
+          text-sm
+          sm:text-base
+          text-orange-50
+          leading-7
+        ">
+          विद्यालयका नयाँ सूचना, कार्यक्रम, समाचार तथा
+          महत्वपूर्ण जानकारीहरू आफ्नो इमेलमा प्राप्त गर्नुहोस्।
+        </p>
+
+
+        <!-- Form -->
+        <form
+          class="
+            mt-7
+            flex
+            flex-col
+            sm:flex-row
+            gap-3
+            max-w-xl
+            mx-auto
+          "
+        >
+
+          <!-- Email -->
+          <div class="relative flex-1">
+
+            <i class="
+              fa-regular
+              fa-envelope
+              absolute
+              left-4
+              top-1/2
+              -translate-y-1/2
+              text-gray-400
+            "></i>
+
+            <input
+              type="email"
+              required
+              placeholder="तपाईंको इमेल ठेगाना"
+              class="
+                w-full
+                h-12
+                pl-11
+                pr-4
+                rounded-xl
+                bg-white
+                text-gray-800
+                text-sm
+                outline-none
+                border-2
+                border-transparent
+                focus:border-orange-300
+                focus:ring-4
+                focus:ring-white/20
+                transition
+              "
+            >
+
+          </div>
+
+
+          <!-- Subscribe Button -->
+          <button
+            type="submit"
+            class="
+              h-12
+              px-6
+              rounded-xl
+              bg-gray-900
+              text-white
+              font-semibold
+              text-sm
+              inline-flex
+              items-center
+              justify-center
+              gap-2
+              hover:bg-gray-800
+              hover:scale-[1.02]
+              active:scale-95
+              transition
+              shadow-lg
+            "
+          >
+            सदस्य बन्नुहोस्
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+        </form>
+
+
+        <!-- Small Text -->
+        <p class="
+          mt-4
+          text-xs
+          text-orange-100
+        ">
+          <i class="fa-solid fa-lock mr-1"></i>
+          तपाईंको इमेल सुरक्षित राखिनेछ। हामी स्प्याम पठाउँदैनौँ।
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  <!------------------------news letter end--------------->
+
+   <!-----------------------Footer Start------------------->
+ <!-- ================= FOOTER ================= -->
+<footer class="w-full bg-slate-900 text-white">
+
+  <!-- Main Footer -->
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-14 lg:py-16">
+
+    <div class="
+      grid
+      grid-cols-1
+      sm:grid-cols-2
+      lg:grid-cols-4
+      gap-10
+      lg:gap-12
+    ">
+
+
+      <!-- ================= SCHOOL INFO ================= -->
+      <div class="lg:col-span-1">
+
+        <!-- Logo -->
+        <a href="#" class="inline-flex items-center gap-3">
+
+          <div class="
+            w-16
+            h-16
+            rounded-2xl
+            bg-white
+            p-2
+            shadow-lg
+          ">
+            <img
+              src="img/logo.png"
+              class="w-full h-full object-contain"
+              alt="कुलाउ माध्यमिक विद्यालयको लोगो"
+            >
+          </div>
+
+          <div>
+            <h2 class="font-bold text-lg">
+              कुलाउ माध्यमिक विद्यालय
+            </h2>
+
+            <p class="text-xs text-slate-400">
+              ज्ञान • अनुशासन • सफलता
+            </p>
+          </div>
+
+        </a>
+
+
+        <!-- Description -->
+        <p class="
+          mt-6
+          text-sm
+          text-slate-400
+          leading-7
+        ">
+          विद्यार्थीहरूको ज्ञान, सीप, चरित्र र आत्मविश्वासको
+          विकास गर्दै जिम्मेवार तथा सक्षम नागरिक निर्माण
+          गर्नु हाम्रो प्रमुख उद्देश्य हो।
+        </p>
+
+
+        <!-- Social -->
+        <div class="mt-6">
+
+          <h3 class="
+            text-sm
+            font-semibold
+            uppercase
+            tracking-wider
+            text-white
+          ">
+            हामीसँग जोडिनुहोस्
+          </h3>
+
+
+          <div class="flex items-center gap-3 mt-4">
+
+            <!-- Facebook -->
+            <a
+              href="https://www.facebook.com/Kulau2073"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-blue-600
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+
+            <!-- YouTube -->
+            <a
+              href="#"
+              aria-label="YouTube"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-red-600
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+
+            <!-- Instagram -->
+            <a
+              href="#"
+              aria-label="Instagram"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-pink-600
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+
+            <!-- TikTok -->
+            <a
+              href="#"
+              aria-label="TikTok"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-black
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- ================= USEFUL LINKS ================= -->
+      <div>
+
+        <h3 class="
+          text-lg
+          font-bold
+          mb-6
+          relative
+          inline-block
+        ">
+          उपयोगी लिङ्कहरू
+
+          <span class="
+            absolute
+            left-0
+            -bottom-2
+            w-10
+            h-[3px]
+            bg-orange-500
+            rounded-full
+          "></span>
+        </h3>
+
+
+        <ul class="space-y-4">
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              परिचय
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              कार्यक्रमहरू
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              भर्ना
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              करियर
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              समाचार तथा कार्यक्रम
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              अनलाइन आवेदन
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- ================= QUICK LINKS ================= -->
+      <div>
+
+        <h3 class="
+          text-lg
+          font-bold
+          mb-6
+          relative
+          inline-block
+        ">
+          विद्यालय
+
+          <span class="
+            absolute
+            left-0
+            -bottom-2
+            w-10
+            h-[3px]
+            bg-orange-500
+            rounded-full
+          "></span>
+        </h3>
+
+
+        <ul class="space-y-4">
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              हाम्रो दृष्टिकोण
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              हाम्रो उद्देश्य
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              प्रधानाध्यापकको सन्देश
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              ग्यालरी
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              ब्लग
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- ================= CONTACT ================= -->
+      <div>
+
+        <h3 class="
+          text-lg
+          font-bold
+          mb-6
+          relative
+          inline-block
+        ">
+          सम्पर्क गर्नुहोस्
+
+          <span class="
+            absolute
+            left-0
+            -bottom-2
+            w-10
+            h-[3px]
+            bg-orange-500
+            rounded-full
+          "></span>
+        </h3>
+
+
+        <ul class="space-y-5">
+
+          <!-- Address -->
+          <li class="flex items-start gap-4">
+
+            <div class="
+              shrink-0
+              w-10
+              h-10
+              rounded-lg
+              bg-slate-800
+              flex
+              items-center
+              justify-center
+              text-orange-400
+            ">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-500">
+                ठेगाना
+              </p>
+
+              <p class="
+                mt-1
+                text-sm
+                text-slate-300
+                leading-6
+              ">
+                कुलाउ, पञ्चेश्वर<br>
+                बैतडी, नेपाल
+              </p>
+            </div>
+
+          </li>
+
+
+          <!-- Email -->
+          <li class="flex items-start gap-4">
+
+            <div class="
+              shrink-0
+              w-10
+              h-10
+              rounded-lg
+              bg-slate-800
+              flex
+              items-center
+              justify-center
+              text-orange-400
+            ">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-500">
+                इमेल
+              </p>
+
+              <a
+                href="mailto:kulaubtd@gmail.com"
+                class="
+                  mt-1
+                  block
+                  text-sm
+                  text-slate-300
+                  hover:text-orange-400
+                  transition
+                "
+              >
+                kulaubtd@gmail.com
+              </a>
+            </div>
+
+          </li>
+
+
+          <!-- Phone -->
+          <li class="flex items-start gap-4">
+
+            <div class="
+              shrink-0
+              w-10
+              h-10
+              rounded-lg
+              bg-slate-800
+              flex
+              items-center
+              justify-center
+              text-orange-400
+            ">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-500">
+                फोन
+              </p>
+
+              <a
+                href="tel:016615178"
+                class="
+                  mt-1
+                  block
+                  text-sm
+                  text-slate-300
+                  hover:text-orange-400
+                  transition
+                "
+              >
+                01-6615178
+              </a>
+            </div>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ================= BOTTOM BAR ================= -->
+  <div class="border-t border-slate-800">
+
+    <div class="
+      max-w-7xl
+      mx-auto
+      px-5
+      sm:px-8
+      lg:px-10
+      py-5
+      flex
+      flex-col
+      sm:flex-row
+      items-center
+      justify-between
+      gap-3
+      text-center
+      sm:text-left
+    ">
+
+      <p class="text-xs sm:text-sm text-slate-500">
+        © २०२६ कुलाउ माध्यमिक विद्यालय। सर्वाधिकार सुरक्षित।
+      </p>
+
+      <p class="text-xs sm:text-sm text-slate-500">
+        ज्ञान • अनुशासन • सफलता
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+  <!-----------------------Footer End------------------->
+</body>
+</html>

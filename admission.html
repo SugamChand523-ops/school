@@ -1,0 +1,1696 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+<body class="min-h-screen bg-gray-300">
+ <!-- Top Section -->
+    <section class="bg-gray-900 text-white shadow-md">
+        <div class="container mx-auto px-4 py-2.5 
+                flex flex-col md:flex-row 
+                items-center justify-between gap-3">
+
+            <!-- Contact / Offer -->
+            <div class="flex items-center gap-2 text-sm md:text-base">
+                <span class="text-gray-300">
+                    Exclusive Discounts Going On
+                </span>
+
+                <span class="hidden md:block text-gray-500">|</span>
+
+                <a href="tel:016615178" class="flex items-center gap-2 
+                  text-green-400 hover:text-green-300 
+                  transition duration-300 font-semibold">
+
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+
+                    <span>Contact on WhatsApp</span>
+
+                    <span class="text-white font-bold">
+                        01-6615178
+                    </span>
+                </a>
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="flex items-center gap-2">
+
+                <span class="text-gray-400 text-sm mr-2 hidden sm:block">
+                    Follow Us:
+                </span>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/siddacademy/" target="_blank" class="w-8 h-8 flex items-center justify-center
+                  rounded-full bg-blue-600
+                  hover:bg-blue-500 hover:scale-110
+                  transition duration-300">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <!-- YouTube -->
+                <a href="#" class="w-8 h-8 flex items-center justify-center
+                  rounded-full bg-red-600
+                  hover:bg-red-500 hover:scale-110
+                  transition duration-300">
+
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="w-8 h-8 flex items-center justify-center
+                  rounded-full bg-pink-600
+                  hover:bg-pink-500 hover:scale-110
+                  transition duration-300">
+
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+    <!----------------Top Section End------------->
+     <!-- Header -->
+      <header class="w-full bg-white shadow-md sticky top-0 z-50">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="min-h-[75px] flex items-center justify-between gap-3">
+
+                <!-- ================= LOGO ================= -->
+                <a href="#" class="flex items-center gap-2 sm:gap-3 min-w-0">
+
+                    <img src="img/logo.png" class="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 object-contain shrink-0"
+                        alt="Kulau Secondary School Logo">
+
+                    <div class="leading-tight min-w-0">
+
+                        <h1 class="
+            text-sm
+            sm:text-base
+            md:text-lg
+            lg:text-xl
+            font-bold
+            italic
+            text-gray-900
+            tracking-wide
+            truncate
+          ">
+                            KULAU SECONDARY SCHOOL
+                        </h1>
+
+                        <p class="
+            text-[8px]
+            sm:text-[10px]
+            md:text-xs
+            font-light
+            italic
+            text-gray-500
+            tracking-wide
+          ">
+                            Knowledge • Discipline • Success
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <!-- ================= DESKTOP NAVIGATION ================= -->
+                <nav class="hidden lg:flex items-center">
+
+                    <ul class="flex items-center gap-5 xl:gap-7">
+
+                        <li>
+                            <a href="index.htm" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="aboutus.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admission.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Admission
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="program.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Programs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="career.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Career
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html" class="
+                text-gray-700
+                font-medium
+                hover:text-blue-600
+                transition
+                duration-300
+              ">
+                                Gallery
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+
+                <!-- ================= RIGHT SIDE ================= -->
+                <div class="flex items-center gap-2 shrink-0">
+
+                    <!-- Login Desktop -->
+                    <a href="login.html" class="
+            hidden sm:flex
+            items-center
+            gap-2
+            px-4
+            py-2
+            rounded-lg
+            bg-blue-600
+            text-white
+            text-sm
+            font-semibold
+            shadow-sm
+            hover:bg-blue-700
+            hover:shadow-md
+            transition
+            duration-300
+          ">
+                        Login
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                    </a>
+
+
+                    <!-- Mobile Menu Button -->
+                    <button id="menuBtn" type="button" class="
+            lg:hidden
+            w-10
+            h-10
+            flex
+            items-center
+            justify-center
+            rounded-lg
+            bg-gray-100
+            text-gray-700
+            hover:bg-blue-100
+            hover:text-blue-600
+            transition
+            duration-300
+          " aria-label="Open Menu">
+                        <i id="menuIcon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= MOBILE MENU ================= -->
+            <div id="mobileMenu" class="hidden lg:hidden border-t border-gray-100">
+
+                <nav class="py-3">
+
+                    <ul class="flex flex-col gap-1">
+
+                        <li>
+                            <a href="index.htm" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-house w-5"></i>
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="aboutus.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-school w-5"></i>
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="admission.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-user-plus w-5"></i>
+                                Admission
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="program.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-book w-5"></i>
+                                Programs
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="carrer.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-briefcase w-5"></i>
+                                Career
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html" class="
+                block
+                px-4
+                py-3
+                rounded-lg
+                text-gray-700
+                font-medium
+                hover:bg-blue-50
+                hover:text-blue-600
+                transition
+              ">
+                                <i class="fa-solid fa-images w-5"></i>
+                                Gallery
+                            </a>
+                        </li>
+
+
+                        <!-- Mobile Login -->
+                        <li class="pt-2">
+
+                            <a href="login.html" class="
+                flex
+                items-center
+                justify-center
+                gap-2
+                w-full
+                px-4
+                py-3
+                rounded-lg
+                bg-blue-600
+                text-white
+                font-semibold
+                hover:bg-blue-700
+                transition
+              ">
+                                Login
+                                <i class="fa-solid fa-right-to-bracket"></i>
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuIcon = document.getElementById("menuIcon");
+
+        menuBtn.addEventListener("click", () => {
+
+            mobileMenu.classList.toggle("hidden");
+
+            if (mobileMenu.classList.contains("hidden")) {
+
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+
+            } else {
+
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-xmark");
+
+            }
+
+        });
+
+    </script>
+    <!-----------------Header End----------->
+
+    <section class="min-h-screen bg-gray-100 py-10 px-4">
+
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Form Card -->
+    <form class="bg-white rounded-2xl shadow-xl overflow-hidden">
+
+      <!-- Header -->
+      <div class="bg-gradient-to-r from-blue-700 to-indigo-600 px-6 py-8 text-white">
+        <h1 class="text-2xl sm:text-3xl font-bold">
+          Student Registration Form
+        </h1>
+        <p class="text-blue-100 mt-2">
+          Please provide your information carefully.
+        </p>
+      </div>
+
+      <div class="p-5 sm:p-8 space-y-10">
+
+        <!-- ================= PERSONAL INFORMATION ================= -->
+        <div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center">
+              <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+              <h2 class="text-xl font-bold text-gray-800">
+                Personal Information
+              </h2>
+              <p class="text-sm text-gray-500">
+                Enter student's basic information
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+            <!-- First Name -->
+            <div>
+              <label for="firstName" class="block text-sm font-semibold text-gray-700 mb-2">
+                First Name
+              </label>
+
+              <input
+                type="text"
+                id="firstName"
+                placeholder="Enter first name"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- Last Name -->
+            <div>
+              <label for="lastName" class="block text-sm font-semibold text-gray-700 mb-2">
+                Last Name
+              </label>
+
+              <input
+                type="text"
+                id="lastName"
+                placeholder="Enter last name"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- DOB -->
+            <div>
+              <label for="dob" class="block text-sm font-semibold text-gray-700 mb-2">
+                Date of Birth
+              </label>
+
+              <input
+                type="date"
+                id="dob"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- Email -->
+            <div>
+              <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">
+                Email Address
+              </label>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="example@gmail.com"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- Mobile -->
+            <div>
+              <label for="mobile" class="block text-sm font-semibold text-gray-700 mb-2">
+                Mobile Number
+              </label>
+
+              <input
+                type="tel"
+                id="mobile"
+                placeholder="98XXXXXXXX"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- Gender -->
+            <div>
+              <label class="block text-sm font-semibold text-gray-700 mb-3">
+                Gender
+              </label>
+
+              <div class="flex flex-wrap gap-5">
+
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="radio"
+                    name="gender"
+                    value="Male"
+                    class="w-4 h-4 text-blue-600"
+                  >
+                  <span>Male</span>
+                </label>
+
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="radio"
+                    name="gender"
+                    value="Female"
+                    class="w-4 h-4 text-blue-600"
+                  >
+                  <span>Female</span>
+                </label>
+
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="radio"
+                    name="gender"
+                    value="Other"
+                    class="w-4 h-4 text-blue-600"
+                  >
+                  <span>Other</span>
+                </label>
+
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="md:col-span-2">
+              <label for="address" class="block text-sm font-semibold text-gray-700 mb-2">
+                Address
+              </label>
+
+              <textarea
+                id="address"
+                rows="3"
+                placeholder="Enter your complete address"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none resize-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              ></textarea>
+            </div>
+
+            <!-- City -->
+            <div>
+              <label for="city" class="block text-sm font-semibold text-gray-700 mb-2">
+                City
+              </label>
+
+              <input
+                type="text"
+                id="city"
+                placeholder="Enter city"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- Pin -->
+            <div>
+              <label for="pin" class="block text-sm font-semibold text-gray-700 mb-2">
+                Pin Code
+              </label>
+
+              <input
+                type="text"
+                id="pin"
+                placeholder="Enter pin code"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition"
+              >
+            </div>
+
+            <!-- Province -->
+            <div>
+              <label for="province" class="block text-sm font-semibold text-gray-700 mb-2">
+                Province
+              </label>
+
+              <select
+                id="province"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 bg-white outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+              >
+                <option value="">Select Province</option>
+                <option>Koshi Province</option>
+                <option>Madhesh Province</option>
+                <option>Bagmati Province</option>
+                <option>Gandaki Province</option>
+                <option>Lumbini Province</option>
+                <option>Karnali Province</option>
+                <option>Sudurpashchim Province</option>
+              </select>
+            </div>
+
+            <!-- Country -->
+            <div>
+              <label for="country" class="block text-sm font-semibold text-gray-700 mb-2">
+                Country
+              </label>
+
+              <select
+                id="country"
+                class="w-full rounded-lg border border-gray-300 px-4 py-3 bg-white outline-none
+                focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+              >
+                <option value="">Select Country</option>
+                <option>Nepal</option>
+                <option>India</option>
+                <option>Bhutan</option>
+                <option>Bangladesh</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- ================= HOBBIES ================= -->
+        <div class="border-t pt-8">
+
+          <h2 class="text-xl font-bold text-gray-800 mb-5">
+            Hobbies & Interests
+          </h2>
+
+          <div class="flex flex-wrap gap-4">
+
+            <label class="flex items-center gap-2 bg-gray-50 border px-4 py-3 rounded-lg cursor-pointer hover:bg-blue-50">
+              <input type="checkbox" name="hobbies" value="Drawing">
+              <span>Drawing</span>
+            </label>
+
+            <label class="flex items-center gap-2 bg-gray-50 border px-4 py-3 rounded-lg cursor-pointer hover:bg-blue-50">
+              <input type="checkbox" name="hobbies" value="Singing">
+              <span>Singing</span>
+            </label>
+
+            <label class="flex items-center gap-2 bg-gray-50 border px-4 py-3 rounded-lg cursor-pointer hover:bg-blue-50">
+              <input type="checkbox" name="hobbies" value="Sketching">
+              <span>Sketching</span>
+            </label>
+
+            <label class="flex items-center gap-2 bg-gray-50 border px-4 py-3 rounded-lg cursor-pointer hover:bg-blue-50">
+              <input type="checkbox" name="hobbies" value="Sports">
+              <span>Sports</span>
+            </label>
+
+          </div>
+
+          <div class="mt-4">
+            <label class="text-sm font-semibold text-gray-700">
+              Other Hobby
+            </label>
+
+            <input
+              type="text"
+              placeholder="Enter other hobby"
+              class="mt-2 w-full md:w-1/2 rounded-lg border border-gray-300 px-4 py-3 outline-none
+              focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            >
+          </div>
+
+        </div>
+
+
+        <!-- ================= ACADEMIC QUALIFICATION ================= -->
+        <div class="border-t pt-8">
+
+          <div class="flex items-center gap-3 mb-5">
+
+            <div class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div>
+              <h2 class="text-xl font-bold text-gray-800">
+                Academic Qualification
+              </h2>
+
+              <p class="text-sm text-gray-500">
+                Enter academic details from Class I to XII
+              </p>
+            </div>
+
+          </div>
+
+          <!-- Responsive Table -->
+          <div class="w-full overflow-x-auto rounded-xl border border-gray-200">
+
+            <table class="w-full min-w-[750px] text-sm">
+
+              <thead>
+                <tr class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+
+                  <th class="px-4 py-4 text-left">
+                    S.N.
+                  </th>
+
+                  <th class="px-4 py-4 text-left">
+                    Examination
+                  </th>
+
+                  <th class="px-4 py-4 text-left">
+                    School
+                  </th>
+
+                  <th class="px-4 py-4 text-left">
+                    Percentage
+                  </th>
+
+                  <th class="px-4 py-4 text-left">
+                    Year of Passing
+                  </th>
+
+                </tr>
+              </thead>
+
+              <tbody class="divide-y divide-gray-200">
+
+                <!-- Class I -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">1</td>
+                  <td class="px-4 py-3 font-medium">Class I</td>
+
+                  <td class="px-4 py-3">
+                    <input
+                      type="text"
+                      placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2 outline-none focus:ring-2 focus:ring-blue-100"
+                    >
+                  </td>
+
+                  <td class="px-4 py-3">
+                    <input
+                      type="number"
+                      min="0"
+                      max="100"
+                      placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2 outline-none focus:ring-2 focus:ring-blue-100"
+                    >
+                  </td>
+
+                  <td class="px-4 py-3">
+                    <input
+                      type="number"
+                      placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2 outline-none focus:ring-2 focus:ring-blue-100"
+                    >
+                  </td>
+                </tr>
+
+                <!-- Class II -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">2</td>
+                  <td class="px-4 py-3 font-medium">Class II</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class III -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">3</td>
+                  <td class="px-4 py-3 font-medium">Class III</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class IV -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">4</td>
+                  <td class="px-4 py-3 font-medium">Class IV</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class V -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">5</td>
+                  <td class="px-4 py-3 font-medium">Class V</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class VI -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">6</td>
+                  <td class="px-4 py-3 font-medium">Class VI</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class VII -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">7</td>
+                  <td class="px-4 py-3 font-medium">Class VII</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class VIII -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">8</td>
+                  <td class="px-4 py-3 font-medium">Class VIII</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class IX -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">9</td>
+                  <td class="px-4 py-3 font-medium">Class IX</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class X -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">10</td>
+                  <td class="px-4 py-3 font-medium">Class X</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class XI -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">11</td>
+                  <td class="px-4 py-3 font-medium">Class XI</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+                <!-- Class XII -->
+                <tr class="hover:bg-blue-50">
+                  <td class="px-4 py-3">12</td>
+                  <td class="px-4 py-3 font-medium">Class XII</td>
+                  <td class="px-4 py-3">
+                    <input type="text" placeholder="School name"
+                      class="w-full min-w-[180px] border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" min="0" max="100" placeholder="%"
+                      class="w-24 border rounded-md px-3 py-2">
+                  </td>
+                  <td class="px-4 py-3">
+                    <input type="number" placeholder="Year"
+                      class="w-28 border rounded-md px-3 py-2">
+                  </td>
+                </tr>
+
+              </tbody>
+            </table>
+
+          </div>
+
+          <p class="text-xs text-gray-500 mt-2">
+            💡 On mobile devices, swipe the table horizontally to view all columns.
+          </p>
+
+        </div>
+
+
+        <!-- ================= COURSE ================= -->
+        <div class="border-t pt-8">
+
+          <h2 class="text-xl font-bold text-gray-800 mb-5">
+            Course Selection
+          </h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+            <label class="flex items-center gap-3 border rounded-xl p-4 cursor-pointer hover:border-blue-500 hover:bg-blue-50 transition">
+              <input type="radio" name="course" value="Computer Engineering"
+                class="w-5 h-5 text-blue-600">
+
+              <span class="font-medium">
+                Computer Engineering
+              </span>
+            </label>
+
+            <label class="flex items-center gap-3 border rounded-xl p-4 cursor-pointer hover:border-blue-500 hover:bg-blue-50 transition">
+              <input type="radio" name="course" value="ISC"
+                class="w-5 h-5 text-blue-600">
+
+              <span class="font-medium">
+                I.Sc
+              </span>
+            </label>
+
+            <label class="flex items-center gap-3 border rounded-xl p-4 cursor-pointer hover:border-blue-500 hover:bg-blue-50 transition">
+              <input type="radio" name="course" value="Management"
+                class="w-5 h-5 text-blue-600">
+
+              <span class="font-medium">
+                Management
+              </span>
+            </label>
+
+            <label class="flex items-center gap-3 border rounded-xl p-4 cursor-pointer hover:border-blue-500 hover:bg-blue-50 transition">
+              <input type="radio" name="course" value="Health Education"
+                class="w-5 h-5 text-blue-600">
+
+              <span class="font-medium">
+                Health / Education
+              </span>
+            </label>
+
+          </div>
+
+        </div>
+
+
+        <!-- ================= BUTTONS ================= -->
+        <div class="border-t pt-8 flex flex-col sm:flex-row gap-3 justify-end">
+
+          <button
+            type="reset"
+            class="px-6 py-3 rounded-lg border border-gray-300 text-gray-700 font-semibold
+            hover:bg-gray-100 transition"
+          >
+            Reset
+          </button>
+
+          <button
+            type="submit"
+            class="px-8 py-3 rounded-lg bg-blue-600 text-white font-semibold
+            shadow-md hover:bg-blue-700 hover:shadow-lg transition flex items-center justify-center gap-2"
+          >
+            Submit Registration
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+        </div>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+
+
+ <!-----------------------Footer Start------------------->
+ <!-- ================= FOOTER ================= -->
+<footer class="w-full bg-slate-900 text-white">
+
+  <!-- Main Footer -->
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-14 lg:py-16">
+
+    <div class="
+      grid
+      grid-cols-1
+      sm:grid-cols-2
+      lg:grid-cols-4
+      gap-10
+      lg:gap-12
+    ">
+
+
+      <!-- ================= SCHOOL INFO ================= -->
+      <div class="lg:col-span-1">
+
+        <!-- Logo -->
+        <a href="#" class="inline-flex items-center gap-3">
+
+          <div class="
+            w-16
+            h-16
+            rounded-2xl
+            bg-white
+            p-2
+            shadow-lg
+          ">
+            <img
+              src="img/logo.png"
+              class="w-full h-full object-contain"
+              alt="कुलाउ माध्यमिक विद्यालयको लोगो"
+            >
+          </div>
+
+          <div>
+            <h2 class="font-bold text-lg">
+              कुलाउ माध्यमिक विद्यालय
+            </h2>
+
+            <p class="text-xs text-slate-400">
+              ज्ञान • अनुशासन • सफलता
+            </p>
+          </div>
+
+        </a>
+
+
+        <!-- Description -->
+        <p class="
+          mt-6
+          text-sm
+          text-slate-400
+          leading-7
+        ">
+          विद्यार्थीहरूको ज्ञान, सीप, चरित्र र आत्मविश्वासको
+          विकास गर्दै जिम्मेवार तथा सक्षम नागरिक निर्माण
+          गर्नु हाम्रो प्रमुख उद्देश्य हो।
+        </p>
+
+
+        <!-- Social -->
+        <div class="mt-6">
+
+          <h3 class="
+            text-sm
+            font-semibold
+            uppercase
+            tracking-wider
+            text-white
+          ">
+            हामीसँग जोडिनुहोस्
+          </h3>
+
+
+          <div class="flex items-center gap-3 mt-4">
+
+            <!-- Facebook -->
+            <a
+              href="https://www.facebook.com/siddacademy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-blue-600
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+
+            <!-- YouTube -->
+            <a
+              href="#"
+              aria-label="YouTube"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-red-600
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+
+            <!-- Instagram -->
+            <a
+              href="#"
+              aria-label="Instagram"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-pink-600
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+
+            <!-- TikTok -->
+            <a
+              href="#"
+              aria-label="TikTok"
+              class="
+                w-10
+                h-10
+                rounded-full
+                bg-slate-800
+                flex
+                items-center
+                justify-center
+                text-slate-300
+                hover:bg-black
+                hover:text-white
+                hover:-translate-y-1
+                transition
+                duration-300
+              "
+            >
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- ================= USEFUL LINKS ================= -->
+      <div>
+
+        <h3 class="
+          text-lg
+          font-bold
+          mb-6
+          relative
+          inline-block
+        ">
+          उपयोगी लिङ्कहरू
+
+          <span class="
+            absolute
+            left-0
+            -bottom-2
+            w-10
+            h-[3px]
+            bg-orange-500
+            rounded-full
+          "></span>
+        </h3>
+
+
+        <ul class="space-y-4">
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              परिचय
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              कार्यक्रमहरू
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              भर्ना
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              करियर
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              समाचार तथा कार्यक्रम
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="
+                flex
+                items-center
+                gap-3
+                text-sm
+                text-slate-400
+                hover:text-white
+                hover:translate-x-1
+                transition
+              "
+            >
+              <i class="fa-solid fa-angle-right text-orange-500"></i>
+              अनलाइन आवेदन
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- ================= QUICK LINKS ================= -->
+      <div>
+
+        <h3 class="
+          text-lg
+          font-bold
+          mb-6
+          relative
+          inline-block
+        ">
+          विद्यालय
+
+          <span class="
+            absolute
+            left-0
+            -bottom-2
+            w-10
+            h-[3px]
+            bg-orange-500
+            rounded-full
+          "></span>
+        </h3>
+
+
+        <ul class="space-y-4">
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              हाम्रो दृष्टिकोण
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              हाम्रो उद्देश्य
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              प्रधानाध्यापकको सन्देश
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              ग्यालरी
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="text-sm text-slate-400 hover:text-orange-400 transition"
+            >
+              ब्लग
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- ================= CONTACT ================= -->
+      <div>
+
+        <h3 class="
+          text-lg
+          font-bold
+          mb-6
+          relative
+          inline-block
+        ">
+          सम्पर्क गर्नुहोस्
+
+          <span class="
+            absolute
+            left-0
+            -bottom-2
+            w-10
+            h-[3px]
+            bg-orange-500
+            rounded-full
+          "></span>
+        </h3>
+
+
+        <ul class="space-y-5">
+
+          <!-- Address -->
+          <li class="flex items-start gap-4">
+
+            <div class="
+              shrink-0
+              w-10
+              h-10
+              rounded-lg
+              bg-slate-800
+              flex
+              items-center
+              justify-center
+              text-orange-400
+            ">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-500">
+                ठेगाना
+              </p>
+
+              <p class="
+                mt-1
+                text-sm
+                text-slate-300
+                leading-6
+              ">
+                कुलाउ, पञ्चेश्वर<br>
+                बैतडी, नेपाल
+              </p>
+            </div>
+
+          </li>
+
+
+          <!-- Email -->
+          <li class="flex items-start gap-4">
+
+            <div class="
+              shrink-0
+              w-10
+              h-10
+              rounded-lg
+              bg-slate-800
+              flex
+              items-center
+              justify-center
+              text-orange-400
+            ">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-500">
+                इमेल
+              </p>
+
+              <a
+                href="mailto:kulaubtd@gmail.com"
+                class="
+                  mt-1
+                  block
+                  text-sm
+                  text-slate-300
+                  hover:text-orange-400
+                  transition
+                "
+              >
+                kulaubtd@gmail.com
+              </a>
+            </div>
+
+          </li>
+
+
+          <!-- Phone -->
+          <li class="flex items-start gap-4">
+
+            <div class="
+              shrink-0
+              w-10
+              h-10
+              rounded-lg
+              bg-slate-800
+              flex
+              items-center
+              justify-center
+              text-orange-400
+            ">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <div>
+              <p class="text-xs text-slate-500">
+                फोन
+              </p>
+
+              <a
+                href="tel:016615178"
+                class="
+                  mt-1
+                  block
+                  text-sm
+                  text-slate-300
+                  hover:text-orange-400
+                  transition
+                "
+              >
+                01-6615178
+              </a>
+            </div>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ================= BOTTOM BAR ================= -->
+  <div class="border-t border-slate-800">
+
+    <div class="
+      max-w-7xl
+      mx-auto
+      px-5
+      sm:px-8
+      lg:px-10
+      py-5
+      flex
+      flex-col
+      sm:flex-row
+      items-center
+      justify-between
+      gap-3
+      text-center
+      sm:text-left
+    ">
+
+      <p class="text-xs sm:text-sm text-slate-500">
+        © २०२६ कुलाउ माध्यमिक विद्यालय। सर्वाधिकार सुरक्षित।
+      </p>
+
+      <p class="text-xs sm:text-sm text-slate-500">
+        ज्ञान • अनुशासन • सफलता
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+  <!-----------------------Footer End------------------->
+
+</body>
+</html>
